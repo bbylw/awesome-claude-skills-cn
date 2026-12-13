@@ -306,6 +306,49 @@ main {
   text-underline-offset: 3px;
 }
 
+/* Default link colour. Without this, prose links fall back to the
+   browser blue and underlines. Tint them to the gold theme, keep
+   visited gold, and use a soft underline that strengthens on hover.
+   Button, nav, card and footer links keep their own styles below. */
+a {
+  color: var(--accent);
+}
+
+a:visited {
+  color: var(--accent);
+}
+
+.section p.lead a,
+.section li a,
+.cat-intro a {
+  color: var(--accent-hover);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: rgba(201, 169, 98, 0.45);
+  text-underline-offset: 3px;
+  transition:
+    color 0.2s ease,
+    text-decoration-color 0.2s ease;
+}
+
+.section p.lead a:hover,
+.section li a:hover,
+.cat-intro a:hover {
+  color: var(--accent-hover);
+  text-decoration-color: var(--accent-hover);
+}
+
+.section p.lead a:visited,
+.section li a:visited {
+  color: var(--accent);
+}
+
+/* TOC links are cards, not prose links. Keep them underline-free. */
+.section .toc a {
+  text-decoration: none;
+  font-weight: 400;
+}
+
 mark {
   background: rgba(201, 169, 98, 0.38);
   color: var(--accent-hover);
