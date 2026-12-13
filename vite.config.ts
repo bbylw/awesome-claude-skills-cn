@@ -5,6 +5,6 @@ export default defineConfig({
     ignorePatterns: ["dist/**"],
   },
   fmt: {
-    ignorePatterns: ["dist/**", "src/data/skills.json"],
+    ignorePatterns: ["dist/**", "src/data/skills.json", "scripts/**", "prerender.mjs"],
   },
 });

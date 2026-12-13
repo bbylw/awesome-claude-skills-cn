@@ -6,9 +6,11 @@
   "type": "module",
   "scripts": {
     "dev": "vp dev",
-    "build": "vp build",
+    "build": "vp build && node prerender.mjs",
     "preview": "vp preview",
-    "check": "vp check"
+    "check": "vp check",
+    "check:upstream": "node scripts/check-upstream.mjs",
+    "check:links": "node scripts/check-links.mjs"
   },
   "devDependencies": {
     "vite-plus": "^1.10.0"

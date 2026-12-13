@@ -118,7 +118,7 @@ Claude Skills 是可复用的指令包，教 AI 智能体如何处理一类特�
 - [deep-research](https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research) - 使用 Gemini Deep Research Agent 执行自主多步研究，适用于市场分析、竞品格局与文献综述。 _作者：[@sanjay3290](https://github.com/sanjay3290)_
 - [postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) - 对 PostgreSQL 数据库执行安全的只读 SQL 查询，支持多连接管理。 _作者：[@sanjay3290](https://github.com/sanjay3290)_
 - [recursive-research](https://github.com/Anjos2/recursive-research) - 跨领域递归研究（理、工、商、艺、人文可达博士级），含来源分级、WDM + 芒格反演决策与磁盘检查点，抗上下文压缩。 _作者：[@Anjos2](https://github.com/Anjos2)_
-- [root-cause-tracing](https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing) - 当错误发生在深层执行环节时，用于回溯寻找原始触发点。
+- [root-cause-tracing](https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/root-cause-tracing.md) - 当错误发生在深层执行环节时，用于回溯寻找原始触发点。
 
 ### 商业与营销
 
@@ -190,132 +190,132 @@ Claude Skills 是可复用的指令包，教 AI 智能体如何处理一类特�
 
 **CRM 与销售**
 
-- [Close Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/close-automation/) - 自动化 Close：leads, contacts, opportunities, activities, and pipelines.。
-- [HubSpot Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/hubspot-automation/) - 自动化 HubSpot：contacts, deals, companies, tickets, and email engagement.。
-- [Pipedrive Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/pipedrive-automation/) - 自动化 Pipedrive：deals, contacts, organizations, activities, and pipelines.。
-- [Salesforce Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/salesforce-automation/) - 自动化 Salesforce：objects, records, SOQL queries, and bulk operations.。
-- [Zoho CRM Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/zoho-crm-automation/) - 自动化 Zoho CRM：leads, contacts, deals, accounts, and modules.。
+- [Close Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/close-automation/) - 自动化 Close：leads, contacts, opportunities, activities, and pipelines.。
+- [HubSpot Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/hubspot-automation/) - 自动化 HubSpot：contacts, deals, companies, tickets, and email engagement.。
+- [Pipedrive Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/pipedrive-automation/) - 自动化 Pipedrive：deals, contacts, organizations, activities, and pipelines.。
+- [Salesforce Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/salesforce-automation/) - 自动化 Salesforce：objects, records, SOQL queries, and bulk operations.。
+- [Zoho CRM Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/zoho-crm-automation/) - 自动化 Zoho CRM：leads, contacts, deals, accounts, and modules.。
 
 **项目管理**
 
-- [Asana Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/asana-automation/) - 自动化 Asana：tasks, projects, sections, assignments, and workspaces.。
-- [Basecamp Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/basecamp-automation/) - 自动化 Basecamp：to-do lists, messages, people, groups, and projects.。
-- [ClickUp Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/clickup-automation/) - 自动化 ClickUp：tasks, lists, spaces, goals, and time tracking.。
-- [Jira Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/jira-automation/) - 自动化 Jira：issues, projects, boards, sprints, and JQL queries.。
-- [Linear Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/linear-automation/) - 自动化 Linear：issues, projects, cycles, teams, and workflows.。
-- [Monday Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/monday-automation/) - 自动化 Monday：boards, items, columns, groups, and workspaces.。
-- [Notion Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/notion-automation/) - 自动化 Notion：pages, databases, blocks, comments, and search.。
-- [Todoist Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/todoist-automation/) - 自动化 Todoist：tasks, projects, sections, labels, and filters.。
-- [Trello Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/trello-automation/) - 自动化 Trello：boards, cards, lists, members, and checklists.。
-- [Wrike Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/wrike-automation/) - 自动化 Wrike：tasks, folders, projects, comments, and workflows.。
+- [Asana Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/asana-automation/) - 自动化 Asana：tasks, projects, sections, assignments, and workspaces.。
+- [Basecamp Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/basecamp-automation/) - 自动化 Basecamp：to-do lists, messages, people, groups, and projects.。
+- [ClickUp Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/clickup-automation/) - 自动化 ClickUp：tasks, lists, spaces, goals, and time tracking.。
+- [Jira Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/jira-automation/) - 自动化 Jira：issues, projects, boards, sprints, and JQL queries.。
+- [Linear Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/linear-automation/) - 自动化 Linear：issues, projects, cycles, teams, and workflows.。
+- [Monday Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/monday-automation/) - 自动化 Monday：boards, items, columns, groups, and workspaces.。
+- [Notion Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/notion-automation/) - 自动化 Notion：pages, databases, blocks, comments, and search.。
+- [Todoist Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/todoist-automation/) - 自动化 Todoist：tasks, projects, sections, labels, and filters.。
+- [Trello Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/trello-automation/) - 自动化 Trello：boards, cards, lists, members, and checklists.。
+- [Wrike Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/wrike-automation/) - 自动化 Wrike：tasks, folders, projects, comments, and workflows.。
 
 **沟通**
 
-- [Discord Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/discord-automation/) - 自动化 Discord：messages, channels, servers, roles, and reactions.。
-- [Intercom Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/intercom-automation/) - 自动化 Intercom：conversations, contacts, companies, tickets, and articles.。
-- [Microsoft Teams Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/microsoft-teams-automation/) - 自动化 Microsoft Teams：messages, channels, teams, chats, and meetings.。
-- [Slack Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/slack-automation/) - 自动化 Slack：messages, channels, search, reactions, threads, and scheduling.。
-- [Telegram Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/telegram-automation/) - 自动化 Telegram：messages, chats, media, groups, and bots.。
-- [WhatsApp Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/whatsapp-automation/) - 自动化 WhatsApp：messages, media, templates, groups, and business profiles.。
+- [Discord Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/discord-automation/) - 自动化 Discord：messages, channels, servers, roles, and reactions.。
+- [Intercom Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/intercom-automation/) - 自动化 Intercom：conversations, contacts, companies, tickets, and articles.。
+- [Microsoft Teams Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/microsoft-teams-automation/) - 自动化 Microsoft Teams：messages, channels, teams, chats, and meetings.。
+- [Slack Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/slack-automation/) - 自动化 Slack：messages, channels, search, reactions, threads, and scheduling.。
+- [Telegram Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/telegram-automation/) - 自动化 Telegram：messages, chats, media, groups, and bots.。
+- [WhatsApp Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/whatsapp-automation/) - 自动化 WhatsApp：messages, media, templates, groups, and business profiles.。
 
 **电子邮件**
 
-- [Gmail Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/gmail-automation/) - 自动化 Gmail：send/reply, search, labels, drafts, and attachments.。
-- [Outlook Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/outlook-automation/) - 自动化 Outlook：emails, folders, contacts, and calendar integration.。
-- [Postmark Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/postmark-automation/) - 自动化 Postmark：transactional emails, templates, servers, and delivery stats.。
-- [SendGrid Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/sendgrid-automation/) - 自动化 SendGrid：emails, templates, contacts, lists, and campaign stats.。
+- [Gmail Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/gmail-automation/) - 自动化 Gmail：send/reply, search, labels, drafts, and attachments.。
+- [Outlook Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/outlook-automation/) - 自动化 Outlook：emails, folders, contacts, and calendar integration.。
+- [Postmark Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/postmark-automation/) - 自动化 Postmark：transactional emails, templates, servers, and delivery stats.。
+- [SendGrid Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/sendgrid-automation/) - 自动化 SendGrid：emails, templates, contacts, lists, and campaign stats.。
 
 **代码与 DevOps**
 
-- [Bitbucket Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/bitbucket-automation/) - 自动化 Bitbucket：repos, PRs, branches, issues, and workspaces.。
-- [CircleCI Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/circleci-automation/) - 自动化 CircleCI：pipelines, workflows, jobs, and project configuration.。
-- [Datadog Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/datadog-automation/) - 自动化 Datadog：monitors, dashboards, metrics, incidents, and alerts.。
-- [GitHub Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/github-automation/) - 自动化 GitHub：issues, PRs, repos, branches, actions, and code search.。
-- [GitLab Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/gitlab-automation/) - 自动化 GitLab：issues, MRs, projects, pipelines, and branches.。
-- [PagerDuty Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/pagerduty-automation/) - 自动化 PagerDuty：incidents, services, schedules, escalation policies, and on-call.。
-- [Render Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/render-automation/) - 自动化 Render：services, deploys, and project management.。
-- [Sentry Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/sentry-automation/) - 自动化 Sentry：issues, events, projects, releases, and alerts.。
-- [Supabase Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/supabase-automation/) - 自动化 Supabase：SQL queries, table schemas, edge functions, and storage.。
-- [Vercel Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/vercel-automation/) - 自动化 Vercel：deployments, projects, domains, environment variables, and logs.。
+- [Bitbucket Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/bitbucket-automation/) - 自动化 Bitbucket：repos, PRs, branches, issues, and workspaces.。
+- [CircleCI Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/circleci-automation/) - 自动化 CircleCI：pipelines, workflows, jobs, and project configuration.。
+- [Datadog Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/datadog-automation/) - 自动化 Datadog：monitors, dashboards, metrics, incidents, and alerts.。
+- [GitHub Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/github-automation/) - 自动化 GitHub：issues, PRs, repos, branches, actions, and code search.。
+- [GitLab Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/gitlab-automation/) - 自动化 GitLab：issues, MRs, projects, pipelines, and branches.。
+- [PagerDuty Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/pagerduty-automation/) - 自动化 PagerDuty：incidents, services, schedules, escalation policies, and on-call.。
+- [Render Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/render-automation/) - 自动化 Render：services, deploys, and project management.。
+- [Sentry Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/sentry-automation/) - 自动化 Sentry：issues, events, projects, releases, and alerts.。
+- [Supabase Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/supabase-automation/) - 自动化 Supabase：SQL queries, table schemas, edge functions, and storage.。
+- [Vercel Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/vercel-automation/) - 自动化 Vercel：deployments, projects, domains, environment variables, and logs.。
 
 **存储与文件**
 
-- [Box Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/box-automation/) - 自动化 Box：files, folders, search, sharing, collaborations, and sign requests.。
-- [Dropbox Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/dropbox-automation/) - 自动化 Dropbox：files, folders, search, sharing, and batch operations.。
-- [Google Drive Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/google-drive-automation/) - 自动化 Google Drive：upload, download, search, share, and organize files.。
-- [OneDrive Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/one-drive-automation/) - 自动化 OneDrive：files, folders, search, sharing, permissions, and versioning.。
+- [Box Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/box-automation/) - 自动化 Box：files, folders, search, sharing, collaborations, and sign requests.。
+- [Dropbox Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/dropbox-automation/) - 自动化 Dropbox：files, folders, search, sharing, and batch operations.。
+- [Google Drive Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/google-drive-automation/) - 自动化 Google Drive：upload, download, search, share, and organize files.。
+- [OneDrive Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/one-drive-automation/) - 自动化 OneDrive：files, folders, search, sharing, permissions, and versioning.。
 
 **电子表格与数据库**
 
-- [Airtable Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/airtable-automation/) - 自动化 Airtable：records, tables, bases, views, and field management.。
-- [Coda Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/coda-automation/) - 自动化 Coda：docs, tables, rows, formulas, and automations.。
-- [Google Sheets Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/googlesheets-automation/) - 自动化 Google Sheets：read/write cells, formatting, formulas, and batch operations.。
+- [Airtable Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/airtable-automation/) - 自动化 Airtable：records, tables, bases, views, and field management.。
+- [Coda Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/coda-automation/) - 自动化 Coda：docs, tables, rows, formulas, and automations.。
+- [Google Sheets Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/googlesheets-automation/) - 自动化 Google Sheets：read/write cells, formatting, formulas, and batch operations.。
 
 **日历与日程**
 
-- [Cal.com Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/cal-com-automation/) - 自动化 Cal.com：event types, bookings, availability, and scheduling.。
-- [Calendly Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/calendly-automation/) - 自动化 Calendly：events, invitees, event types, scheduling links, and availability.。
-- [Google Calendar Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/google-calendar-automation/) - 自动化 Google Calendar：events, attendees, free/busy, and recurring schedules.。
-- [Outlook Calendar Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/outlook-calendar-automation/) - 自动化 Outlook Calendar：events, attendees, reminders, and recurring schedules.。
+- [Cal.com Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/cal-com-automation/) - 自动化 Cal.com：event types, bookings, availability, and scheduling.。
+- [Calendly Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/calendly-automation/) - 自动化 Calendly：events, invitees, event types, scheduling links, and availability.。
+- [Google Calendar Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/google-calendar-automation/) - 自动化 Google Calendar：events, attendees, free/busy, and recurring schedules.。
+- [Outlook Calendar Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/outlook-calendar-automation/) - 自动化 Outlook Calendar：events, attendees, reminders, and recurring schedules.。
 
 **社交媒体**
 
-- [Instagram Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/instagram-automation/) - 自动化 Instagram：posts, stories, comments, media, and business insights.。
-- [LinkedIn Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/linkedin-automation/) - 自动化 LinkedIn：posts, profiles, companies, images, and comments.。
-- [Reddit Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/reddit-automation/) - 自动化 Reddit：posts, comments, subreddits, voting, and moderation.。
-- [TikTok Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/tiktok-automation/) - 自动化 TikTok：video uploads, queries, and creator management.。
-- [Twitter Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/twitter-automation/) - 自动化 Twitter：tweets, search, users, lists, and engagement.。
-- [YouTube Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/youtube-automation/) - 自动化 YouTube：videos, channels, playlists, comments, and subscriptions.。
+- [Instagram Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/instagram-automation/) - 自动化 Instagram：posts, stories, comments, media, and business insights.。
+- [LinkedIn Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/linkedin-automation/) - 自动化 LinkedIn：posts, profiles, companies, images, and comments.。
+- [Reddit Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/reddit-automation/) - 自动化 Reddit：posts, comments, subreddits, voting, and moderation.。
+- [TikTok Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/tiktok-automation/) - 自动化 TikTok：video uploads, queries, and creator management.。
+- [Twitter Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/twitter-automation/) - 自动化 Twitter：tweets, search, users, lists, and engagement.。
+- [YouTube Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/youtube-automation/) - 自动化 YouTube：videos, channels, playlists, comments, and subscriptions.。
 
 **营销与邮件营销**
 
-- [ActiveCampaign Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/activecampaign-automation/) - 自动化 ActiveCampaign：contacts, deals, campaigns, lists, and automations.。
-- [Brevo Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/brevo-automation/) - 自动化 Brevo：contacts, email campaigns, transactional emails, and lists.。
-- [ConvertKit Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/convertkit-automation/) - 自动化 ConvertKit：subscribers, tags, sequences, broadcasts, and forms.。
-- [Klaviyo Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/klaviyo-automation/) - 自动化 Klaviyo：profiles, lists, segments, campaigns, and events.。
-- [Mailchimp Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/mailchimp-automation/) - 自动化 Mailchimp：audiences, campaigns, templates, segments, and reports.。
+- [ActiveCampaign Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/activecampaign-automation/) - 自动化 ActiveCampaign：contacts, deals, campaigns, lists, and automations.。
+- [Brevo Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/brevo-automation/) - 自动化 Brevo：contacts, email campaigns, transactional emails, and lists.。
+- [ConvertKit Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/convertkit-automation/) - 自动化 ConvertKit：subscribers, tags, sequences, broadcasts, and forms.。
+- [Klaviyo Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/klaviyo-automation/) - 自动化 Klaviyo：profiles, lists, segments, campaigns, and events.。
+- [Mailchimp Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/mailchimp-automation/) - 自动化 Mailchimp：audiences, campaigns, templates, segments, and reports.。
 
 **支持与客服**
 
-- [Freshdesk Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/freshdesk-automation/) - 自动化 Freshdesk：tickets, contacts, agents, groups, and canned responses.。
-- [Freshservice Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/freshservice-automation/) - 自动化 Freshservice：tickets, assets, changes, problems, and service catalog.。
-- [Help Scout Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/helpdesk-automation/) - 自动化 Help Scout：conversations, customers, mailboxes, and tags.。
-- [Zendesk Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/zendesk-automation/) - 自动化 Zendesk：tickets, users, organizations, search, and macros.。
+- [Freshdesk Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/freshdesk-automation/) - 自动化 Freshdesk：tickets, contacts, agents, groups, and canned responses.。
+- [Freshservice Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/freshservice-automation/) - 自动化 Freshservice：tickets, assets, changes, problems, and service catalog.。
+- [Help Scout Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/helpdesk-automation/) - 自动化 Help Scout：conversations, customers, mailboxes, and tags.。
+- [Zendesk Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/zendesk-automation/) - 自动化 Zendesk：tickets, users, organizations, search, and macros.。
 
 **电商与支付**
 
-- [Shopify Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/shopify-automation/) - 自动化 Shopify：products, orders, customers, inventory, and GraphQL queries.。
-- [Square Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/square-automation/) - 自动化 Square：payments, customers, catalog, orders, and locations.。
-- [Stripe Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/stripe-automation/) - 自动化 Stripe：charges, customers, products, subscriptions, and refunds.。
+- [Shopify Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/shopify-automation/) - 自动化 Shopify：products, orders, customers, inventory, and GraphQL queries.。
+- [Square Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/square-automation/) - 自动化 Square：payments, customers, catalog, orders, and locations.。
+- [Stripe Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/stripe-automation/) - 自动化 Stripe：charges, customers, products, subscriptions, and refunds.。
 
 **设计与协作**
 
-- [Canva Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/canva-automation/) - 自动化 Canva：designs, templates, assets, folders, and brand kits.。
-- [Confluence Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/confluence-automation/) - 自动化 Confluence：pages, spaces, search, CQL, labels, and versions.。
-- [DocuSign Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/docusign-automation/) - 自动化 DocuSign：envelopes, templates, signing, and document management.。
-- [Figma Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/figma-automation/) - 自动化 Figma：files, components, comments, projects, and team management.。
-- [Miro Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/miro-automation/) - 自动化 Miro：boards, sticky notes, shapes, connectors, and items.。
-- [Webflow Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/webflow-automation/) - 自动化 Webflow：CMS collections, items, sites, publishing, and assets.。
+- [Canva Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/canva-automation/) - 自动化 Canva：designs, templates, assets, folders, and brand kits.。
+- [Confluence Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/confluence-automation/) - 自动化 Confluence：pages, spaces, search, CQL, labels, and versions.。
+- [DocuSign Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/docusign-automation/) - 自动化 DocuSign：envelopes, templates, signing, and document management.。
+- [Figma Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/figma-automation/) - 自动化 Figma：files, components, comments, projects, and team management.。
+- [Miro Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/miro-automation/) - 自动化 Miro：boards, sticky notes, shapes, connectors, and items.。
+- [Webflow Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/webflow-automation/) - 自动化 Webflow：CMS collections, items, sites, publishing, and assets.。
 
 **分析与数据**
 
-- [Amplitude Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/amplitude-automation/) - 自动化 Amplitude：events, cohorts, user properties, and analytics queries.。
-- [Google Analytics Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/google-analytics-automation/) - 自动化 Google Analytics：reports, dimensions, metrics, and property management.。
-- [Mixpanel Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/mixpanel-automation/) - 自动化 Mixpanel：events, funnels, cohorts, annotations, and JQL queries.。
-- [PostHog Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/posthog-automation/) - 自动化 PostHog：events, persons, feature flags, insights, and annotations.。
-- [Segment Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/segment-automation/) - 自动化 Segment：sources, destinations, tracking, and warehouse connections.。
+- [Amplitude Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/amplitude-automation/) - 自动化 Amplitude：events, cohorts, user properties, and analytics queries.。
+- [Google Analytics Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/google-analytics-automation/) - 自动化 Google Analytics：reports, dimensions, metrics, and property management.。
+- [Mixpanel Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/mixpanel-automation/) - 自动化 Mixpanel：events, funnels, cohorts, annotations, and JQL queries.。
+- [PostHog Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/posthog-automation/) - 自动化 PostHog：events, persons, feature flags, insights, and annotations.。
+- [Segment Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/segment-automation/) - 自动化 Segment：sources, destinations, tracking, and warehouse connections.。
 
 **人事**
 
-- [BambooHR Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/bamboohr-automation/) - 自动化 BambooHR：employees, time off, reports, and directory management.。
+- [BambooHR Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/bamboohr-automation/) - 自动化 BambooHR：employees, time off, reports, and directory management.。
 
 **自动化平台**
 
-- [Make Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/make-automation/) - 自动化 Make：scenarios, connections, and execution management.。
+- [Make Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/make-automation/) - 自动化 Make：scenarios, connections, and execution management.。
 
 **会议**
 
-- [Zoom Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/zoom-automation/) - 自动化 Zoom：meetings, recordings, participants, webinars, and reports.。
+- [Zoom Automation](https://github.com/ComposioHQ/awesome-claude-skills/tree/99e2a29515451cce8ed324b551a78864a70c27d4/zoom-automation/) - 自动化 Zoom：meetings, recordings, participants, webinars, and reports.。
 
 ---
 
