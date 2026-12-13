@@ -10,6 +10,7 @@ const normUrl = (u) =>
     .toLowerCase()
     .replace(/\/$/, "")
     .replace(/\/(tree|blob)\/[^/]+\//, "/$1/")
+    .replace("michalparkola/tapestry-skills/", "michalparkola/tapestry-skills-for-claude-code/")
     // root-cause-tracing moved inside systematic-debugging in obra/superpowers;
     // local copy uses the current complete blob URL, upstream still lists the old tree URL.
     .replace(
@@ -17,13 +18,27 @@ const normUrl = (u) =>
       "https://github.com/obra/superpowers/tree/skills/root-cause-tracing",
     );
 
-// Policy: follow the latest upstream. Items upstream has discarded are
-// discarded here too. The 78 "App Automation via Composio" skills are still
-// listed in the upstream README as relative links (./stripe-automation/),
-// but their directories no longer exist on upstream master (they were
-// removed in the 2790447 reorganization and are absent from
-// composio-skills/). They are intentionally excluded from both sides.
+// Policy: keep only items that still exist. Drop:
+// - the 78 "App Automation via Composio" skills (listed upstream as
+//   relative links, but absent from upstream master and composio-skills/
+//   since the 2790447 reorganization);
+// - 6 third-party links whose target repo/path no longer exists and has
+//   no live replacement: software-architecture, tapestry,
+//   computer-forensics, file-deletion, metadata-extraction,
+//   threat-hunting-with-sigma-rules.
+// great_cto stays: the repo is public and live (verified by page fetch),
+// even though some HEAD checks return false 404s.
+// tapestry-skills repo was renamed; local URLs use the new repo name and
+// normUrl below maps the old name back for comparison.
 const DROPPED_HEADING = "App Automation via Composio";
+const DROPPED_NAMES = new Set([
+  "software-architecture",
+  "tapestry",
+  "computer-forensics",
+  "file-deletion",
+  "metadata-extraction",
+  "threat-hunting-with-sigma-rules",
+]);
 const resolveUrl = (u) =>
   u.startsWith("./")
     ? "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/" + u.slice(2)
@@ -77,7 +92,9 @@ if (!res.ok) {
   process.exit(1);
 }
 const upstreamAll = parseUpstream(await res.text());
-const upstream = upstreamAll.filter((i) => i.heading !== DROPPED_HEADING);
+const upstream = upstreamAll.filter(
+  (i) => i.heading !== DROPPED_HEADING && !DROPPED_NAMES.has(i.name),
+);
 
 const byUrl = (list) => new Map(list.map((i) => [normUrl(i.url), i]));
 const upMap = byUrl(upstream);

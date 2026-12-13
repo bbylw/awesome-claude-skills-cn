@@ -251,12 +251,6 @@
               "authorUrl": "https://github.com/yusufkaraaslan"
             },
             {
-              "name": "software-architecture",
-              "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/ddd/skills/software-architecture",
-              "zh": "实现包含 Clean Architecture、SOLID 原则在内的软件设计模式。",
-              "en": "Implements design patterns including Clean Architecture, SOLID principles, and comprehensive software design best practices."
-            },
-            {
               "name": "subagent-driven-development",
               "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sadd/skills/subagent-driven-development",
               "zh": "派发独立子代理处理任务，在迭代间进行代码审查 checkpoint。",
@@ -394,7 +388,7 @@
           "items": [
             {
               "name": "article-extractor",
-              "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/article-extractor",
+              "url": "https://github.com/michalparkola/tapestry-skills/tree/main/article-extractor",
               "zh": "提取网页文章的全文本及元数据。",
               "en": "Extract full article text and metadata from web pages."
             },
@@ -496,7 +490,7 @@
             },
             {
               "name": "youtube-transcript",
-              "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript",
+              "url": "https://github.com/michalparkola/tapestry-skills/tree/main/youtube-transcript",
               "zh": "获取 YouTube 视频字幕并准备摘要。",
               "en": "Fetch transcripts from YouTube videos and prepare summaries."
             },
@@ -570,15 +564,9 @@
             },
             {
               "name": "ship-learn-next",
-              "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/ship-learn-next",
+              "url": "https://github.com/michalparkola/tapestry-skills/tree/main/ship-learn-next",
               "zh": "根据反馈循环迭代构建或学习内容的技能。",
               "en": "Skill to help iterate on what to build or learn next, based on feedback loops."
-            },
-            {
-              "name": "tapestry",
-              "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry",
-              "zh": "将相关文档互联并总结为知识网络。",
-              "en": "Interlink and summarize related documents into knowledge networks."
             }
           ]
         }
@@ -631,42 +619,6 @@
               "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/test-fixing",
               "zh": "检测失败的测试并提出补丁修复方案。",
               "en": "Detect failing tests and propose patches or fixes."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "security",
-      "titleZh": "安全与系统",
-      "titleEn": "Security & Systems",
-      "emoji": "🔒",
-      "groups": [
-        {
-          "items": [
-            {
-              "name": "computer-forensics",
-              "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/computer-forensics",
-              "zh": "数字取证分析与调查技巧。",
-              "en": "Digital forensics analysis and investigation techniques."
-            },
-            {
-              "name": "file-deletion",
-              "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/file-deletion",
-              "zh": "安全的文件删除与数据粉碎方法。",
-              "en": "Secure file deletion and data sanitization methods."
-            },
-            {
-              "name": "metadata-extraction",
-              "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction",
-              "zh": "为取证目的提取并分析文件元数据。",
-              "en": "Extract and analyze file metadata for forensic purposes."
-            },
-            {
-              "name": "threat-hunting-with-sigma-rules",
-              "url": "https://github.com/jthack/threat-hunting-with-sigma-rules-skill",
-              "zh": "使用 Sigma 检测规则搜寻威胁并分析安全事件。 ---",
-              "en": "Use Sigma detection rules to hunt for threats and analyze security events."
             }
           ]
         }

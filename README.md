@@ -44,7 +44,6 @@
   - [创意与媒体](#创意与媒体)
   - [生产力与组织](#生产力与组织)
   - [协作与项目管理](#协作与项目管理)
-  - [安全与系统](#安全与系统)
   - [辅助技术](#辅助技术)
 - [快速开始](#快速开始)
 - [如何创建技能](#如何创建技能)
@@ -105,7 +104,6 @@ Claude Skills 是可复用的指令包，教 AI 智能体如何处理一类特�
 - [Septim Agents Pack](https://septimlabs.com/tools/agents?utm_source=awesome-claude-skills&utm_medium=awesome-list&utm_campaign=oss-backlink) - 10 个命名的 Claude Code 子代理（Atlas、Luca、Canon、Ember、Tally、Nova、Ward、Mira、Juno、Pip），覆盖规划、架构、品牌、营销、财务、设计、法律、客服、研究与协调，放入 .claude/agents/ 即可用。 _作者：[@septimlabs-code](https://github.com/septimlabs-code)_
 - [Skill Creator](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/skill-creator/) - 引导创建有效的 Claude 技能，通过专业知识和工作流扩展能力。
 - [Skill Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) - 几分钟内自动将任何文档网站转换为 Claude AI 技能。 _作者：[@yusufkaraaslan](https://github.com/yusufkaraaslan)_
-- [software-architecture](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/ddd/skills/software-architecture) - 实现包含 Clean Architecture、SOLID 原则在内的软件设计模式。
 - [subagent-driven-development](https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sadd/skills/subagent-driven-development) - 派发独立子代理处理任务，在迭代间进行代码审查 checkpoint。
 - [test-driven-development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) - 在编写实现代码前，先用于实现功能或修复 Bug 的技能。
 - [using-git-worktrees](https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/) - 创建孤立的 Git worktrees，带有智能目录选择与安全验证。
@@ -130,7 +128,7 @@ Claude Skills 是可复用的指令包，教 AI 智能体如何处理一类特�
 
 ### 沟通与写作
 
-- [article-extractor](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/article-extractor) - 提取网页文章的全文本及元数据。
+- [article-extractor](https://github.com/michalparkola/tapestry-skills/tree/main/article-extractor) - 提取网页文章的全文本及元数据。
 - [brainstorming](https://github.com/obra/superpowers/tree/main/skills/brainstorming) - 通过结构化提问将粗略的想法转化为完整的设计方案。
 - [Content Research Writer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer/) - 通过调研、添加引用、改进开头等方式协助撰写高质量内容。
 - [family-history-research](https://github.com/emaynard/claude-family-history-research-skill) - 在规划家族史和谱系研究项目时提供协助。
@@ -147,7 +145,7 @@ Claude Skills 是可复用的指令包，教 AI 智能体如何处理一类特�
 - [Slack GIF Creator](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/slack-gif-creator/) - 创作专门为 Slack 优化的动画 GIF，带有大小校验功能。
 - [Theme Factory](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/theme-factory/) - 为 artifacts 应用专业的主题，包含幻灯片、文档和 HTML 落地页。
 - [Video Downloader](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/video-downloader/) - 从 YouTube 等平台下载视频用于离线查看或存档。
-- [youtube-transcript](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript) - 获取 YouTube 视频字幕并准备摘要。
+- [youtube-transcript](https://github.com/michalparkola/tapestry-skills/tree/main/youtube-transcript) - 获取 YouTube 视频字幕并准备摘要。
 - [swiftui-design-skill](https://github.com/wholiver/swiftui-design-skill) - SwiftUI 前端设计技能 — 反 AI Slop 六条铁律、设计方向顾问、品牌资产协议、五维评审，支持全部主流 AI 智能体平台。 _作者：[@wholiver](https://github.com/wholiver)_
 - [Pixelbin-Media-Generation](https://github.com/anandpareek-hub/pixelbin-claude-skill) - 通过 85+ API 组合生成与编辑图片和视频，并构建视觉精美的网页。
 
@@ -160,8 +158,7 @@ Claude Skills 是可复用的指令包，教 AI 智能体如何处理一类特�
 - [Raffle Winner Picker](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/raffle-winner-picker/) - 从清单或表格中随机选择中奖者，使用加密安全的随机性。
 - [solo-skills](https://github.com/rockscy/solo-skills) - 面向独立创始人与独立开发者的 7 个双语（EN+中文）技能：发布推文、客户邮件、决策框架、复盘，每个技能都包含明确的「何时不使用」章节。
 - [Tailored Resume Generator](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/tailored-resume-generator/) - 分析职位描述，生成突出相关经验、技能与成就的定制简历，最大化面试机会。
-- [ship-learn-next](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/ship-learn-next) - 根据反馈循环迭代构建或学习内容的技能。
-- [tapestry](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry) - 将相关文档互联并总结为知识网络。
+- [ship-learn-next](https://github.com/michalparkola/tapestry-skills/tree/main/ship-learn-next) - 根据反馈循环迭代构建或学习内容的技能。
 
 ### 协作与项目管理
 
@@ -171,13 +168,6 @@ Claude Skills 是可复用的指令包，教 AI 智能体如何处理一类特�
 - [outline](https://github.com/sanjay3290/ai-skills/tree/main/skills/outline) - 搜索、阅读、创建和管理 Outline wiki 实例中的文档（云端或自托管）。 _作者：[@sanjay3290](https://github.com/sanjay3290)_
 - [review-implementing](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/review-implementing) - 评估代码实施方案是否符合规格说明。
 - [test-fixing](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/test-fixing) - 检测失败的测试并提出补丁修复方案。
-
-### 安全与系统
-
-- [computer-forensics](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/computer-forensics) - 数字取证分析与调查技巧。
-- [file-deletion](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/file-deletion) - 安全的文件删除与数据粉碎方法。
-- [metadata-extraction](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction) - 为取证目的提取并分析文件元数据。
-- [threat-hunting-with-sigma-rules](https://github.com/jthack/threat-hunting-with-sigma-rules-skill) - 使用 Sigma 检测规则搜寻威胁并分析安全事件。 ---
 
 ### 辅助技术
 
