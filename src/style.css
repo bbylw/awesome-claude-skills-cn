@@ -241,7 +241,11 @@ main {
   margin-bottom: 28px;
   border: 1px solid var(--border);
   box-shadow: var(--shadow-card);
-  scroll-margin-top: calc(var(--toolbar-top) + var(--toolbar-h) + 14px);
+  /* Anchor jumps land below the sticky nav + toolbar. The toolbar lives
+     inside #skills, so it is not stuck yet at jump time: the pinned nav
+     (65px) and a gap are enough. Adding the toolbar height here left a
+     large empty band above the section. */
+  scroll-margin-top: calc(var(--nav-h) + 24px);
 }
 
 .section h2 {
@@ -878,8 +882,12 @@ ul.body-list li::marker {
 
 .btn-primary {
   background: linear-gradient(180deg, var(--accent-hover), var(--accent));
-  color: #141005;
+  color: #141005 !important;
   box-shadow: 0 4px 18px var(--accent-glow);
+}
+
+.btn-primary:visited {
+  color: #141005 !important;
 }
 
 .btn-primary:hover {
@@ -1001,7 +1009,7 @@ footer p {
 
   .section {
     padding: 26px 20px;
-    scroll-margin-top: calc(var(--toolbar-top) + var(--toolbar-h) + 12px);
+    scroll-margin-top: calc(var(--nav-h) + 20px);
   }
 
   .cat-summary {
