@@ -156,14 +156,7 @@ const renderPage = () => `
         <li><a href="https://claude.ai/marketplace" target="_blank" rel="noopener noreferrer">Claude 技能市场</a> - 发现并分享技能</li>
       </ul>
     </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <p>内容跟随上游 <a href="${UPSTREAM}" target="_blank" rel="noopener noreferrer">ComposioHQ/awesome-claude-skills</a>，中文版由本仓库维护。</p>
-      <p>基于 Apache License 2.0（上游）· 本站构建于 Vite+ 与 pnpm</p>
-    </div>
-  </footer>`;
+  </main>`;
 
 mkdirSync("dist", { recursive: true });
 const html = readFileSync("dist/index.html", "utf8");
