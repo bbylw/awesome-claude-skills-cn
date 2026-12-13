@@ -1,0 +1,20 @@
+{
+  "name": "awesome-claude-skills-cn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "精选 Claude Skills 中文清单站，跟随上游 ComposioHQ/awesome-claude-skills 更新；技术栈 Vite+ (vite-plus) + pnpm。",
+  "type": "module",
+  "scripts": {
+    "dev": "vp dev",
+    "build": "vp build",
+    "preview": "vp preview",
+    "check": "vp check"
+  },
+  "devDependencies": {
+    "vite-plus": "^1.10.0"
+  },
+  "engines": {
+    "node": "^22.18.0 || ^24.11.0 || >=26.0.0"
+  },
+  "packageManager": "pnpm@12.29.0"
+}

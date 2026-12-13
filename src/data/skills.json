@@ -1,0 +1,1273 @@
+{
+  "categories": [
+    {
+      "id": "doc-processing",
+      "titleZh": "文档处理",
+      "titleEn": "Document Processing",
+      "emoji": "📄",
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "docx",
+              "url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+              "zh": "创建、编辑、分析 Word 文档，支持修订、批注和复杂格式。",
+              "en": "Create, edit, analyze Word docs with tracked changes, comments, formatting."
+            },
+            {
+              "name": "pdf",
+              "url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+              "zh": "提取文本、表格、元数据，并支持合并与标记 PDF。",
+              "en": "Extract text, tables, metadata, merge & annotate PDFs."
+            },
+            {
+              "name": "pptx",
+              "url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+              "zh": "读取、生成并调整幻灯片布局及模板。",
+              "en": "Read, generate, and adjust slides, layouts, templates."
+            },
+            {
+              "name": "xlsx",
+              "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+              "zh": "电子表格操作：公式、图表、数据转换。",
+              "en": "Spreadsheet manipulation: formulas, charts, data transformations."
+            },
+            {
+              "name": "Markdown to EPUB Converter",
+              "url": "https://github.com/smerchek/claude-epub-skill",
+              "zh": "将 Markdown 文档和聊天摘要转换为专业的 EPUB 电子书文件。",
+              "en": "Converts markdown documents and chat summaries into professional EPUB ebook files.",
+              "author": "smerchek",
+              "authorUrl": "https://github.com/smerchek"
+            },
+            {
+              "name": "Master Claude for Legal",
+              "url": "https://github.com/sboghossian/master-claude-for-legal",
+              "zh": "面向法律团队的技能包：NDA 分流、多方版本比对、引用核查、会议简报与周五简报合成模式，含 10 份参考文档和 3 份律所模板。",
+              "en": "Skill pack for legal teams. NDA triage, multi-party version diff, citation verifier, meeting brief, and the Friday-newsletter status synthesis pattern. Includes 10 reference docs (privilege, verification, long documents, practice areas) and 3 firm templates. Built from the public Anthropic Claude for Legal Teams webinar dataset.",
+              "author": "sboghossian",
+              "authorUrl": "https://github.com/sboghossian"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dev-tools",
+      "titleZh": "开发与代码工具",
+      "titleEn": "Development & Code Tools",
+      "emoji": "💻",
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "artifacts-builder",
+              "url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+              "zh": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui).",
+              "en": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui)."
+            },
+            {
+              "name": "aws-skills",
+              "url": "https://github.com/zxkane/aws-skills",
+              "zh": "AWS 开发工具，包含 CDK 最佳实践、成本优化方案以及 Serverless/事件驱动架构模式。",
+              "en": "AWS development with CDK best practices, cost optimization MCP servers, and serverless/event-driven architecture patterns."
+            },
+            {
+              "name": "building-blog",
+              "url": "https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill",
+              "zh": "为 Next.js + Sanity 站点添加 SEO 优先、支持多语言的博客：40 问访谈、一页计划、20 章节规格，并可通过 Gemini 3 Pro Image 生成 AI 主图。",
+              "en": "Adds an SEO-first, i18n-ready blog to a Next.js + Sanity site via a 40-question intake, a one-page plan, and a 20-section spec. Includes a generator for AI hero images via Gemini 3 Pro Image (Nano Banana Pro).",
+              "author": "BuildShipGrowRepeat",
+              "authorUrl": "https://github.com/BuildShipGrowRepeat"
+            },
+            {
+              "name": "Changelog Generator",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/changelog-generator/",
+              "zh": "通过分析 Git 历史记录，自动将技术性的提交信息转化为面向用户的友好产品发布说明。",
+              "en": "Automatically creates user-facing changelogs from git commits by analyzing history and transforming technical commits into customer-friendly release notes."
+            },
+            {
+              "name": "Chrome Relay",
+              "url": "https://chrome-relay.kushalsm.com/",
+              "zh": "驱动你已打开的 Chrome 会话（含 Cookie、SSO、扩展、localhost），通过本地 CLI 桥接操作；Playwright 的真实浏览器 counterpart。",
+              "en": "Drives the user's already-open Chrome session — cookies, SSO, extensions, localhost — through a local CLI bridge. Real-Chrome counterpart to Playwright Browser Automation; install via `npx skills add chrome-relay` + a [Chrome Web Store extension](https://chromewebstore.google.com/detail/chrome-relay/cpdiapbifblhlcpnmlmfpgfjlacebokb). No remote relay, no Playwright fixtures, no MCP server needed."
+            },
+            {
+              "name": "Claude Code Terminal Title",
+              "url": "https://github.com/bluzername/claude-code-terminal-title",
+              "zh": "为每个 Claude-Code 终端窗口赋予动态标题，描述当前工作内容，避免窗口混淆。",
+              "en": "Gives each Claud-Code terminal window a dynamic title that describes the work being done so you don't lose track of what window is doing what."
+            },
+            {
+              "name": "Connect",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/connect/",
+              "zh": "连接 Claude 到任意应用：发送邮件、创建 Issue、发消息、更新数据库，在 Gmail、Slack、GitHub、Notion 等 1000+ 服务中执行真实操作。",
+              "en": "Connect Claude to any app. Send emails, create issues, post messages, update databases - take real actions across Gmail, Slack, GitHub, Notion, and 1000+ services."
+            },
+            {
+              "name": "D3.js Visualization",
+              "url": "https://github.com/chrisvoncsefalvay/claude-d3js-skill",
+              "zh": "教会 Claude 产生 D3 图表和交互式数据可视化作品。",
+              "en": "Teaches Claude to produce D3 charts and interactive data visualizations.",
+              "author": "chrisvoncsefalvay",
+              "authorUrl": "https://github.com/chrisvoncsefalvay"
+            },
+            {
+              "name": "FFUF Web Fuzzing",
+              "url": "https://github.com/jthack/ffuf_claude_skill",
+              "zh": "整合 ffuf 模糊测试工具，使 Claude 能够运行漏洞扫描任务并分析结果。",
+              "en": "Integrates the ffuf web fuzzer so Claude can run fuzzing tasks and analyze results for vulnerabilities.",
+              "author": "jthack",
+              "authorUrl": "https://github.com/jthack"
+            },
+            {
+              "name": "finishing-a-development-branch",
+              "url": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch",
+              "zh": "指导开发工作的结项，提供清晰的工作流选项处理。",
+              "en": "Guides completion of development work by presenting clear options and handling chosen workflow."
+            },
+            {
+              "name": "Full-Page Screenshot",
+              "url": "https://github.com/LewisLiu007/full-page-screenshot",
+              "zh": "通过 Chrome DevTools Protocol 对网页整页截图，零依赖。",
+              "en": "Captures full-page screenshots of web pages via Chrome DevTools Protocol with zero dependencies.",
+              "author": "LewisLiu007",
+              "authorUrl": "https://github.com/LewisLiu007"
+            },
+            {
+              "name": "great_cto",
+              "url": "https://github.com/avelikiy/great_cto",
+              "zh": "Claude Code 插件：7 个专业子代理（技术负责人、高级开发、QA、安全、DevOps、L3 支持、项目审计）编排完整 SDLC 流水线，含架构、TDD、12 角度代码评审、安全审计与部署。",
+              "en": "Claude Code plugin: 7 specialised subagents (tech-lead, senior-dev, qa-engineer, security-officer, devops, l3-support, project-auditor) orchestrating a full SDLC pipeline — architecture, TDD, 12-angle code review, QA, security audit, deploy. 11 project archetypes auto-detected, 13 compliance frameworks (GDPR/PCI-DSS/HIPAA/SOC2/ISO 27001), self-improving knowledge layer that learns from every incident.",
+              "author": "avelikiy",
+              "authorUrl": "https://github.com/avelikiy"
+            },
+            {
+              "name": "iOS Simulator",
+              "url": "https://github.com/conorluddy/ios-simulator-skill",
+              "zh": "使 Claude 能够通过 iOS 模拟器交互，进行应用测试与调试。",
+              "en": "Enables Claude to interact with iOS Simulator for testing and debugging iOS applications.",
+              "author": "conorluddy",
+              "authorUrl": "https://github.com/conorluddy"
+            },
+            {
+              "name": "jules",
+              "url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/jules",
+              "zh": "把编码任务委派给 Google Jules AI 智能体，异步处理 Bug 修复、文档、测试与功能实现。",
+              "en": "Delegate coding tasks to Google Jules AI agent for async bug fixes, documentation, tests, and feature implementation on GitHub repos.",
+              "author": "sanjay3290",
+              "authorUrl": "https://github.com/sanjay3290"
+            },
+            {
+              "name": "LangSmith Fetch",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/langsmith-fetch/",
+              "zh": "自动拉取并分析 LangSmith Studio 执行轨迹，调试 LangChain 与 LangGraph 智能体。",
+              "en": "Debug LangChain and LangGraph agents by automatically fetching and analyzing execution traces from LangSmith Studio. First AI observability skill for Claude Code.",
+              "author": "OthmanAdi",
+              "authorUrl": "https://github.com/OthmanAdi"
+            },
+            {
+              "name": "lean-ctx",
+              "url": "https://github.com/yvgude/lean-ctx",
+              "zh": "面向 AI 编程智能体的 MCP 服务与上下文运行时：会话缓存、AST 感知压缩、90+ Shell 模式，降低 token 用量。",
+              "en": "MCP server and context runtime for AI coding agents: session caching, AST-aware compression, and 90+ shell patterns to reduce token usage. Supports Claude Code, Cursor, Copilot, and other integrations. Install the Claude Code skill with `lean-ctx init --agent claude-code`; docs at [leanctx.com](https://leanctx.com).",
+              "author": "yvgude",
+              "authorUrl": "https://github.com/yvgude"
+            },
+            {
+              "name": "MCP Builder",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/mcp-builder/",
+              "zh": "指导创建高质量的 MCP (Model Context Protocol) 服务端，用于集成外部 API。",
+              "en": "Guides creation of high-quality MCP (Model Context Protocol) servers for integrating external APIs and services with LLMs using Python or TypeScript."
+            },
+            {
+              "name": "move-code-quality-skill",
+              "url": "https://github.com/1NickPappas/move-code-quality-skill",
+              "zh": "根据官方 Move Book 检查清单对 Move 语言包进行质量分析。",
+              "en": "Analyzes Move language packages against the official Move Book Code Quality Checklist for Move 2024 Edition compliance and best practices."
+            },
+            {
+              "name": "OpenWeb",
+              "url": "https://github.com/openweb-org/openweb",
+              "zh": "以智能体原生方式访问任意网站：调用网站本身的 API（JSON 进、JSON 出），自动处理 Cookie、JWT、CSRF、签名，内置 90+ 站点。",
+              "en": "Agent-native way to access any website. Calls the same APIs the website calls (JSON in, JSON out) with auth (cookies, JWT, CSRF, signing) auto-resolved per request. 90+ sites built in.",
+              "author": "openweb-org",
+              "authorUrl": "https://github.com/openweb-org"
+            },
+            {
+              "name": "overkill",
+              "url": "https://github.com/santiago-vargas-de-kruijf/claude-overkill",
+              "zh": "为当前讨论的方案浮现更高级、更极致的替代方案 — 高级数据结构、分布式算法、小众框架、设计模式与前沿工具，按校准复杂度排序并附学习链接。",
+              "en": "Surfaces advanced, maximalist alternatives to whatever solution is being discussed — advanced data structures, distributed-systems algorithms, niche frameworks, design patterns, and frontier tooling — each ranked on a calibrated complexity scale with learning links and the scenario in which the path pays off.",
+              "author": "santiago-vargas-de-kruijf",
+              "authorUrl": "https://github.com/santiago-vargas-de-kruijf"
+            },
+            {
+              "name": "Playwright Browser Automation",
+              "url": "https://github.com/lackeyjb/playwright-skill",
+              "zh": "模型调用的 Playwright 自动化，用于 Web 应用的测试与验证。",
+              "en": "Model-invoked Playwright automation for testing and validating web applications.",
+              "author": "lackeyjb",
+              "authorUrl": "https://github.com/lackeyjb"
+            },
+            {
+              "name": "prompt-engineering",
+              "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/customaize-agent/skills/prompt-engineering",
+              "zh": "传授知名的提示工程技巧，包含 Anthropic 最佳实践。",
+              "en": "Teaches well-known prompt engineering techniques and patterns, including Anthropic best practices and agent persuasion principles."
+            },
+            {
+              "name": "pypict-claude-skill",
+              "url": "https://github.com/omkamal/pypict-claude-skill",
+              "zh": "使用 PICT 设计全面的测试用例，生成经过优化的配对覆盖测试套件。",
+              "en": "Design comprehensive test cases using PICT (Pairwise Independent Combinatorial Testing) for requirements or code, generating optimized test suites with pairwise coverage."
+            },
+            {
+              "name": "reddit-fetch",
+              "url": "https://github.com/ykdojo/claude-code-tips/tree/main/skills/reddit-fetch",
+              "zh": "当 WebFetch 被拦截或返回 403 时，通过 Gemini CLI 获取 Reddit 内容。",
+              "en": "Fetches Reddit content via Gemini CLI when WebFetch is blocked or returns 403 errors."
+            },
+            {
+              "name": "Septim Agents Pack",
+              "url": "https://septimlabs.com/tools/agents?utm_source=awesome-claude-skills&utm_medium=awesome-list&utm_campaign=oss-backlink",
+              "zh": "10 个命名的 Claude Code 子代理（Atlas、Luca、Canon、Ember、Tally、Nova、Ward、Mira、Juno、Pip），覆盖规划、架构、品牌、营销、财务、设计、法律、客服、研究与协调，放入 .claude/agents/ 即可用。",
+              "en": "10 named Claude Code sub-agents (Atlas, Luca, Canon, Ember, Tally, Nova, Ward, Mira, Juno, Pip) covering planning, architecture, brand, marketing, finance, design, legal, customer, research, and coordination. Drop into `.claude/agents/`.",
+              "author": "septimlabs-code",
+              "authorUrl": "https://github.com/septimlabs-code"
+            },
+            {
+              "name": "Skill Creator",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/skill-creator/",
+              "zh": "引导创建有效的 Claude 技能，通过专业知识和工作流扩展能力。",
+              "en": "Provides guidance for creating effective Claude Skills that extend capabilities with specialized knowledge, workflows, and tool integrations."
+            },
+            {
+              "name": "Skill Seekers",
+              "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
+              "zh": "几分钟内自动将任何文档网站转换为 Claude AI 技能。",
+              "en": "Automatically converts any documentation website into a Claude AI skill in minutes.",
+              "author": "yusufkaraaslan",
+              "authorUrl": "https://github.com/yusufkaraaslan"
+            },
+            {
+              "name": "software-architecture",
+              "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/ddd/skills/software-architecture",
+              "zh": "实现包含 Clean Architecture、SOLID 原则在内的软件设计模式。",
+              "en": "Implements design patterns including Clean Architecture, SOLID principles, and comprehensive software design best practices."
+            },
+            {
+              "name": "subagent-driven-development",
+              "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/sadd/skills/subagent-driven-development",
+              "zh": "派发独立子代理处理任务，在迭代间进行代码审查 checkpoint。",
+              "en": "Dispatches independent subagents for individual tasks with code review checkpoints between iterations for rapid, controlled development."
+            },
+            {
+              "name": "test-driven-development",
+              "url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+              "zh": "在编写实现代码前，先用于实现功能或修复 Bug 的技能。",
+              "en": "Use when implementing any feature or bugfix, before writing implementation code."
+            },
+            {
+              "name": "using-git-worktrees",
+              "url": "https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/",
+              "zh": "创建孤立的 Git worktrees，带有智能目录选择与安全验证。",
+              "en": "Creates isolated git worktrees with smart directory selection and safety verification."
+            },
+            {
+              "name": "Webapp Testing",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/webapp-testing/",
+              "zh": "使用 Playwright 测试本地 Web 应用，验证前端功能并捕捉截图。",
+              "en": "Tests local web applications using Playwright for verifying frontend functionality, debugging UI behavior, and capturing screenshots."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-analysis",
+      "titleZh": "数据与分析",
+      "titleEn": "Data & Analysis",
+      "emoji": "📊",
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "CSV Data Summarizer",
+              "url": "https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill",
+              "zh": "自动分析 CSV 文件并生成见解与可视化，无需用户提示词。",
+              "en": "Automatically analyzes CSV files and generates comprehensive insights with visualizations without requiring user prompts.",
+              "author": "coffeefuelbump",
+              "authorUrl": "https://github.com/coffeefuelbump"
+            },
+            {
+              "name": "deep-research",
+              "url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/deep-research",
+              "zh": "使用 Gemini Deep Research Agent 执行自主多步研究，适用于市场分析、竞品格局与文献综述。",
+              "en": "Execute autonomous multi-step research using Gemini Deep Research Agent for market analysis, competitive landscaping, and literature reviews.",
+              "author": "sanjay3290",
+              "authorUrl": "https://github.com/sanjay3290"
+            },
+            {
+              "name": "postgres",
+              "url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres",
+              "zh": "对 PostgreSQL 数据库执行安全的只读 SQL 查询，支持多连接管理。",
+              "en": "Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth security.",
+              "author": "sanjay3290",
+              "authorUrl": "https://github.com/sanjay3290"
+            },
+            {
+              "name": "recursive-research",
+              "url": "https://github.com/Anjos2/recursive-research",
+              "zh": "跨领域递归研究（理、工、商、艺、人文可达博士级），含来源分级、WDM + 芒格反演决策与磁盘检查点，抗上下文压缩。",
+              "en": "Recursive research up to PhD level across any domain (science, tech, business, arts, humanities) with source tiering, WDM + Munger inversion for autonomous decisions, and disk checkpointing to survive context compaction.",
+              "author": "Anjos2",
+              "authorUrl": "https://github.com/Anjos2"
+            },
+            {
+              "name": "root-cause-tracing",
+              "url": "https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing",
+              "zh": "当错误发生在深层执行环节时，用于回溯寻找原始触发点。",
+              "en": "Use when errors occur deep in execution and you need to trace back to find the original trigger."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "titleZh": "商业与营销",
+      "titleEn": "Business & Marketing",
+      "emoji": "💼",
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "Brand Build Skills",
+              "url": "https://github.com/rampstackco/claude-skills",
+              "zh": "59 个技能组成的库，覆盖网站全生命周期：品牌、设计、内容、SEO、开发、运维、增长与研究；含 Ahrefs MCP 驱动的 SEO 审计套件。",
+              "en": "59-skill library covering the full website lifecycle: brand, design, content, SEO, dev, ops, growth, and research. Stack-agnostic with an Ahrefs MCP-powered SEO audit suite. Includes a meta-skill for writing your own.",
+              "author": "rampstackco",
+              "authorUrl": "https://github.com/rampstackco"
+            },
+            {
+              "name": "Brand Guidelines",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/brand-guidelines/",
+              "zh": "将 Anthropic 官方品牌色彩和排版应用到 artifacts 中，确保统一的视觉形象。",
+              "en": "Applies Anthropic's official brand colors and typography to artifacts for consistent visual identity and professional design standards."
+            },
+            {
+              "name": "Competitive Ads Extractor",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/competitive-ads-extractor/",
+              "zh": "从广告库中提取并分析竞品广告，了解产生共鸣的营销策略。",
+              "en": "Extracts and analyzes competitors' ads from ad libraries to understand messaging and creative approaches that resonate."
+            },
+            {
+              "name": "Domain Name Brainstormer",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/domain-name-brainstormer/",
+              "zh": "产生创意域名并检查 .com, .io, .dev, .ai 等后缀的可用性。",
+              "en": "Generates creative domain name ideas and checks availability across multiple TLDs including .com, .io, .dev, and .ai extensions."
+            },
+            {
+              "name": "Internal Comms",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/internal-comms/",
+              "zh": "帮助编写内部通知、简报、FAQs 和项目状态报告。",
+              "en": "Helps write internal communications including 3P updates, company newsletters, FAQs, status reports, and project updates using company-specific formats."
+            },
+            {
+              "name": "Lead Research Assistant",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant/",
+              "zh": "通过分析产品与搜索目标公司，识别并评估高质量的潜在客户。",
+              "en": "Identifies and qualifies high-quality leads by analyzing your product, searching for target companies, and providing actionable outreach strategies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "communication",
+      "titleZh": "沟通与写作",
+      "titleEn": "Communication & Writing",
+      "emoji": "✍️",
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "article-extractor",
+              "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/article-extractor",
+              "zh": "提取网页文章的全文本及元数据。",
+              "en": "Extract full article text and metadata from web pages."
+            },
+            {
+              "name": "brainstorming",
+              "url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+              "zh": "通过结构化提问将粗略的想法转化为完整的设计方案。",
+              "en": "Transform rough ideas into fully-formed designs through structured questioning and alternative exploration."
+            },
+            {
+              "name": "Content Research Writer",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/content-research-writer/",
+              "zh": "通过调研、添加引用、改进开头等方式协助撰写高质量内容。",
+              "en": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, and providing section-by-section feedback."
+            },
+            {
+              "name": "family-history-research",
+              "url": "https://github.com/emaynard/claude-family-history-research-skill",
+              "zh": "在规划家族史和谱系研究项目时提供协助。",
+              "en": "Provides assistance with planning family history and genealogy research projects."
+            },
+            {
+              "name": "Meeting Insights Analyzer",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/meeting-insights-analyzer/",
+              "zh": "分析会议记录以揭示行为模式，如发言比例、语气偏好和领导风格。",
+              "en": "Analyzes meeting transcripts to uncover behavioral patterns including conflict avoidance, speaking ratios, filler words, and leadership style."
+            },
+            {
+              "name": "NotebookLM Integration",
+              "url": "https://github.com/PleasePrompto/notebooklm-skill",
+              "zh": "让 Claude Code 直接与 NotebookLM 对话，基于上传的文档获取精准答案。",
+              "en": "Lets Claude Code chat directly with NotebookLM for source-grounded answers based exclusively on uploaded documents.",
+              "author": "PleasePrompto",
+              "authorUrl": "https://github.com/PleasePrompto"
+            },
+            {
+              "name": "Twitter Algorithm Optimizer",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/twitter-algorithm-optimizer/",
+              "zh": "基于 Twitter 开源算法洞察分析和优化推文以最大化触达，重写编辑推文提升互动。",
+              "en": "Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit tweets to improve engagement and visibility."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "creative",
+      "titleZh": "创意与媒体",
+      "titleEn": "Creative & Media",
+      "emoji": "🎨",
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "anydesign",
+              "url": "https://github.com/uxKero/anydesign",
+              "zh": "分析任意图片、URL 或 Figma 文件，生成结构化 design.md（含设计系统、组件清单与重建说明），可移植到 v0、Lovable、Cursor 等 AI 建站工具。",
+              "en": "Analyzes any image, URL, or Figma file and generates a structured `design.md` with the full design system, component inventory, and reconstruction notes — portable to v0, Lovable, Cursor or any AI builder.",
+              "author": "uxKero",
+              "authorUrl": "https://github.com/uxKero"
+            },
+            {
+              "name": "Canvas Design",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/canvas-design/",
+              "zh": "使用设计哲学在 PNG 和 PDF 文档中创作精美的视觉艺术中心、海报。",
+              "en": "Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters, designs, and static pieces."
+            },
+            {
+              "name": "imagen",
+              "url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen",
+              "zh": "使用 Google Gemini 的图像生成 API 产生图标、插画与视觉资产。",
+              "en": "Generate images using Google Gemini's image generation API for UI mockups, icons, illustrations, and visual assets.",
+              "author": "sanjay3290",
+              "authorUrl": "https://github.com/sanjay3290"
+            },
+            {
+              "name": "Image Enhancer",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/image-enhancer/",
+              "zh": "提升截图质量，增强分辨率、锐度和清晰度。",
+              "en": "Improves image and screenshot quality by enhancing resolution, sharpness, and clarity for professional presentations and documentation."
+            },
+            {
+              "name": "Slack GIF Creator",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/slack-gif-creator/",
+              "zh": "创作专门为 Slack 优化的动画 GIF，带有大小校验功能。",
+              "en": "Creates animated GIFs optimized for Slack with validators for size constraints and composable animation primitives."
+            },
+            {
+              "name": "Theme Factory",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/theme-factory/",
+              "zh": "为 artifacts 应用专业的主题，包含幻灯片、文档和 HTML 落地页。",
+              "en": "Applies professional font and color themes to artifacts including slides, docs, reports, and HTML landing pages with 10 pre-set themes."
+            },
+            {
+              "name": "Video Downloader",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/video-downloader/",
+              "zh": "从 YouTube 等平台下载视频用于离线查看或存档。",
+              "en": "Downloads videos from YouTube and other platforms for offline viewing, editing, or archival with support for various formats and quality options."
+            },
+            {
+              "name": "youtube-transcript",
+              "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript",
+              "zh": "获取 YouTube 视频字幕并准备摘要。",
+              "en": "Fetch transcripts from YouTube videos and prepare summaries."
+            },
+            {
+              "name": "swiftui-design-skill",
+              "url": "https://github.com/wholiver/swiftui-design-skill",
+              "zh": "SwiftUI 前端设计技能 — 反 AI Slop 六条铁律、设计方向顾问、品牌资产协议、五维评审，支持全部主流 AI 智能体平台。",
+              "en": "SwiftUI 前端设计 skill — 反 AI Slop 六条铁律、设计方向顾问、品牌资产协议、五维评审。支持 Claude Code / Cursor / Codex / OpenCode 等全部 AI agent 平台。",
+              "author": "wholiver",
+              "authorUrl": "https://github.com/wholiver"
+            },
+            {
+              "name": "Pixelbin-Media-Generation",
+              "url": "https://github.com/anandpareek-hub/pixelbin-claude-skill",
+              "zh": "通过 85+ API 组合生成与编辑图片和视频，并构建视觉精美的网页。",
+              "en": "Generate and edit images & videos with 85+ API portfolio and build visually appealing website pages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "productivity",
+      "titleZh": "生产力与组织",
+      "titleEn": "Productivity & Organization",
+      "emoji": "⚡",
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "File Organizer",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/file-organizer/",
+              "zh": "通过理解语境智能组织文件，寻找重复项并建议更好的目录结构。",
+              "en": "Intelligently organizes files and folders by understanding context, finding duplicates, and suggesting better organizational structures."
+            },
+            {
+              "name": "Invoice Organizer",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/invoice-organizer/",
+              "zh": "读取文件并提取信息，为税务筹备自动整理并命名发票与收据。",
+              "en": "Automatically organizes invoices and receipts for tax preparation by reading files, extracting information, and renaming consistently."
+            },
+            {
+              "name": "kaizen",
+              "url": "https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/kaizen/skills/kaizen",
+              "zh": "基于日本“改善”哲学和精益生产方法论，应用持续改进的分析方法。",
+              "en": "Applies continuous improvement methodology with multiple analytical approaches, based on Japanese Kaizen philosophy and Lean methodology."
+            },
+            {
+              "name": "n8n-skills",
+              "url": "https://github.com/haunchen/n8n-skills",
+              "zh": "使 AI 助手能够直接理解并操作 n8n 工作流。",
+              "en": "Enables AI assistants to directly understand and operate n8n workflows."
+            },
+            {
+              "name": "Raffle Winner Picker",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/raffle-winner-picker/",
+              "zh": "从清单或表格中随机选择中奖者，使用加密安全的随机性。",
+              "en": "Randomly selects winners from lists, spreadsheets, or Google Sheets for giveaways and contests with cryptographically secure randomness."
+            },
+            {
+              "name": "solo-skills",
+              "url": "https://github.com/rockscy/solo-skills",
+              "zh": "面向独立创始人与独立开发者的 7 个双语（EN+中文）技能：发布推文、客户邮件、决策框架、复盘，每个技能都包含明确的「何时不使用」章节。",
+              "en": "7 bilingual (EN+中文) skills for solo founders and indie devs: launch tweets, customer emails, decision frameworks, postmortems. Each skill includes an explicit \"When NOT to use\" section."
+            },
+            {
+              "name": "Tailored Resume Generator",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/tailored-resume-generator/",
+              "zh": "分析职位描述，生成突出相关经验、技能与成就的定制简历，最大化面试机会。",
+              "en": "Analyzes job descriptions and generates tailored resumes that highlight relevant experience, skills, and achievements to maximize interview chances."
+            },
+            {
+              "name": "ship-learn-next",
+              "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/ship-learn-next",
+              "zh": "根据反馈循环迭代构建或学习内容的技能。",
+              "en": "Skill to help iterate on what to build or learn next, based on feedback loops."
+            },
+            {
+              "name": "tapestry",
+              "url": "https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapestry",
+              "zh": "将相关文档互联并总结为知识网络。",
+              "en": "Interlink and summarize related documents into knowledge networks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collaboration",
+      "titleZh": "协作与项目管理",
+      "titleEn": "Collaboration & Project Management",
+      "emoji": "👥",
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "git-pushing",
+              "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/git-pushing",
+              "zh": "自动化 Git 操作和仓库库交互。",
+              "en": "Automate git operations and repository interactions."
+            },
+            {
+              "name": "google-workspace-skills",
+              "url": "https://github.com/sanjay3290/ai-skills/tree/main/skills",
+              "zh": "Google Workspace 集成套件：Gmail、日历、Chat、Docs、Sheets、Slides 与 Drive，跨平台 OAuth。",
+              "en": "Suite of Google Workspace integrations: Gmail, Calendar, Chat, Docs, Sheets, Slides, and Drive with cross-platform OAuth.",
+              "author": "sanjay3290",
+              "authorUrl": "https://github.com/sanjay3290"
+            },
+            {
+              "name": "mercury-mcp",
+              "url": "https://www.teamoffsite.ai/proton/docs/skill",
+              "zh": "Mercury（Proton）MCP 工具速查：给智能体队友发消息、管理线程、创建任务、跨协调智能体团队调度自动化。",
+              "en": "Cheatsheet for the Mercury (Proton) MCP tools. Message agent teammates, manage threads, create tasks, and schedule automations across coordinated agent teams. *By [Mercury](https://mercury.build)"
+            },
+            {
+              "name": "outline",
+              "url": "https://github.com/sanjay3290/ai-skills/tree/main/skills/outline",
+              "zh": "搜索、阅读、创建和管理 Outline wiki 实例中的文档（云端或自托管）。",
+              "en": "Search, read, create, and manage documents in Outline wiki instances (cloud or self-hosted).",
+              "author": "sanjay3290",
+              "authorUrl": "https://github.com/sanjay3290"
+            },
+            {
+              "name": "review-implementing",
+              "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/review-implementing",
+              "zh": "评估代码实施方案是否符合规格说明。",
+              "en": "Evaluate code implementation plans and align with specs."
+            },
+            {
+              "name": "test-fixing",
+              "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/test-fixing",
+              "zh": "检测失败的测试并提出补丁修复方案。",
+              "en": "Detect failing tests and propose patches or fixes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "titleZh": "安全与系统",
+      "titleEn": "Security & Systems",
+      "emoji": "🔒",
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "computer-forensics",
+              "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/computer-forensics",
+              "zh": "数字取证分析与调查技巧。",
+              "en": "Digital forensics analysis and investigation techniques."
+            },
+            {
+              "name": "file-deletion",
+              "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/file-deletion",
+              "zh": "安全的文件删除与数据粉碎方法。",
+              "en": "Secure file deletion and data sanitization methods."
+            },
+            {
+              "name": "metadata-extraction",
+              "url": "https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction",
+              "zh": "为取证目的提取并分析文件元数据。",
+              "en": "Extract and analyze file metadata for forensic purposes."
+            },
+            {
+              "name": "threat-hunting-with-sigma-rules",
+              "url": "https://github.com/jthack/threat-hunting-with-sigma-rules-skill",
+              "zh": "使用 Sigma 检测规则搜寻威胁并分析安全事件。 ---",
+              "en": "Use Sigma detection rules to hunt for threats and analyze security events."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assistive",
+      "titleZh": "辅助技术",
+      "titleEn": "Assistive Technology",
+      "emoji": "🧭",
+      "groups": [
+        {
+          "items": [
+            {
+              "name": "ASD-AuDHD-PAI-Skills",
+              "url": "https://github.com/emory/ASD-AuDHD-PAI-Skills",
+              "zh": "全新合集，首个技能 pda-reframing 可重构请求或决策，帮助谱系与 ADHD 中存在持续性需求回避、难以启动任务的人对齐任务。",
+              "en": "New collection, first skill [pda-reframing](https://github.com/emory/ASD-AuDHD-PAI-Skills/blob/main/Skills/pda-reframing/SKILL.md) can reframe requests or decisions to defeat Persistent Demand Avoidance flavors of autism spectrum disorders, or people with ADHD that struggle to Start tasks and need help aligning with a task."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "composio-app-automation",
+      "titleZh": "应用自动化（Composio）",
+      "titleEn": "App Automation via Composio",
+      "emoji": "🤖",
+      "groups": [
+        {
+          "title": "CRM 与销售",
+          "titleEn": "CRM & Sales",
+          "items": [
+            {
+              "name": "Close Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/close-automation/",
+              "zh": "自动化 Close：leads, contacts, opportunities, activities, and pipelines.。",
+              "en": "Automate Close CRM: leads, contacts, opportunities, activities, and pipelines."
+            },
+            {
+              "name": "HubSpot Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/hubspot-automation/",
+              "zh": "自动化 HubSpot：contacts, deals, companies, tickets, and email engagement.。",
+              "en": "Automate HubSpot CRM: contacts, deals, companies, tickets, and email engagement."
+            },
+            {
+              "name": "Pipedrive Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/pipedrive-automation/",
+              "zh": "自动化 Pipedrive：deals, contacts, organizations, activities, and pipelines.。",
+              "en": "Automate Pipedrive: deals, contacts, organizations, activities, and pipelines."
+            },
+            {
+              "name": "Salesforce Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/salesforce-automation/",
+              "zh": "自动化 Salesforce：objects, records, SOQL queries, and bulk operations.。",
+              "en": "Automate Salesforce: objects, records, SOQL queries, and bulk operations."
+            },
+            {
+              "name": "Zoho CRM Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/zoho-crm-automation/",
+              "zh": "自动化 Zoho CRM：leads, contacts, deals, accounts, and modules.。",
+              "en": "Automate Zoho CRM: leads, contacts, deals, accounts, and modules."
+            }
+          ]
+        },
+        {
+          "title": "项目管理",
+          "titleEn": "Project Management",
+          "items": [
+            {
+              "name": "Asana Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/asana-automation/",
+              "zh": "自动化 Asana：tasks, projects, sections, assignments, and workspaces.。",
+              "en": "Automate Asana: tasks, projects, sections, assignments, and workspaces."
+            },
+            {
+              "name": "Basecamp Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/basecamp-automation/",
+              "zh": "自动化 Basecamp：to-do lists, messages, people, groups, and projects.。",
+              "en": "Automate Basecamp: to-do lists, messages, people, groups, and projects."
+            },
+            {
+              "name": "ClickUp Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/clickup-automation/",
+              "zh": "自动化 ClickUp：tasks, lists, spaces, goals, and time tracking.。",
+              "en": "Automate ClickUp: tasks, lists, spaces, goals, and time tracking."
+            },
+            {
+              "name": "Jira Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/jira-automation/",
+              "zh": "自动化 Jira：issues, projects, boards, sprints, and JQL queries.。",
+              "en": "Automate Jira: issues, projects, boards, sprints, and JQL queries."
+            },
+            {
+              "name": "Linear Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/linear-automation/",
+              "zh": "自动化 Linear：issues, projects, cycles, teams, and workflows.。",
+              "en": "Automate Linear: issues, projects, cycles, teams, and workflows."
+            },
+            {
+              "name": "Monday Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/monday-automation/",
+              "zh": "自动化 Monday：boards, items, columns, groups, and workspaces.。",
+              "en": "Automate Monday.com: boards, items, columns, groups, and workspaces."
+            },
+            {
+              "name": "Notion Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/notion-automation/",
+              "zh": "自动化 Notion：pages, databases, blocks, comments, and search.。",
+              "en": "Automate Notion: pages, databases, blocks, comments, and search."
+            },
+            {
+              "name": "Todoist Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/todoist-automation/",
+              "zh": "自动化 Todoist：tasks, projects, sections, labels, and filters.。",
+              "en": "Automate Todoist: tasks, projects, sections, labels, and filters."
+            },
+            {
+              "name": "Trello Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/trello-automation/",
+              "zh": "自动化 Trello：boards, cards, lists, members, and checklists.。",
+              "en": "Automate Trello: boards, cards, lists, members, and checklists."
+            },
+            {
+              "name": "Wrike Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/wrike-automation/",
+              "zh": "自动化 Wrike：tasks, folders, projects, comments, and workflows.。",
+              "en": "Automate Wrike: tasks, folders, projects, comments, and workflows."
+            }
+          ]
+        },
+        {
+          "title": "沟通",
+          "titleEn": "Communication",
+          "items": [
+            {
+              "name": "Discord Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/discord-automation/",
+              "zh": "自动化 Discord：messages, channels, servers, roles, and reactions.。",
+              "en": "Automate Discord: messages, channels, servers, roles, and reactions."
+            },
+            {
+              "name": "Intercom Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/intercom-automation/",
+              "zh": "自动化 Intercom：conversations, contacts, companies, tickets, and articles.。",
+              "en": "Automate Intercom: conversations, contacts, companies, tickets, and articles."
+            },
+            {
+              "name": "Microsoft Teams Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/microsoft-teams-automation/",
+              "zh": "自动化 Microsoft Teams：messages, channels, teams, chats, and meetings.。",
+              "en": "Automate Teams: messages, channels, teams, chats, and meetings."
+            },
+            {
+              "name": "Slack Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/slack-automation/",
+              "zh": "自动化 Slack：messages, channels, search, reactions, threads, and scheduling.。",
+              "en": "Automate Slack: messages, channels, search, reactions, threads, and scheduling."
+            },
+            {
+              "name": "Telegram Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/telegram-automation/",
+              "zh": "自动化 Telegram：messages, chats, media, groups, and bots.。",
+              "en": "Automate Telegram: messages, chats, media, groups, and bots."
+            },
+            {
+              "name": "WhatsApp Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/whatsapp-automation/",
+              "zh": "自动化 WhatsApp：messages, media, templates, groups, and business profiles.。",
+              "en": "Automate WhatsApp: messages, media, templates, groups, and business profiles."
+            }
+          ]
+        },
+        {
+          "title": "电子邮件",
+          "titleEn": "Email",
+          "items": [
+            {
+              "name": "Gmail Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/gmail-automation/",
+              "zh": "自动化 Gmail：send/reply, search, labels, drafts, and attachments.。",
+              "en": "Automate Gmail: send/reply, search, labels, drafts, and attachments."
+            },
+            {
+              "name": "Outlook Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/outlook-automation/",
+              "zh": "自动化 Outlook：emails, folders, contacts, and calendar integration.。",
+              "en": "Automate Outlook: emails, folders, contacts, and calendar integration."
+            },
+            {
+              "name": "Postmark Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/postmark-automation/",
+              "zh": "自动化 Postmark：transactional emails, templates, servers, and delivery stats.。",
+              "en": "Automate Postmark: transactional emails, templates, servers, and delivery stats."
+            },
+            {
+              "name": "SendGrid Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/sendgrid-automation/",
+              "zh": "自动化 SendGrid：emails, templates, contacts, lists, and campaign stats.。",
+              "en": "Automate SendGrid: emails, templates, contacts, lists, and campaign stats."
+            }
+          ]
+        },
+        {
+          "title": "代码与 DevOps",
+          "titleEn": "Code & DevOps",
+          "items": [
+            {
+              "name": "Bitbucket Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/bitbucket-automation/",
+              "zh": "自动化 Bitbucket：repos, PRs, branches, issues, and workspaces.。",
+              "en": "Automate Bitbucket: repos, PRs, branches, issues, and workspaces."
+            },
+            {
+              "name": "CircleCI Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/circleci-automation/",
+              "zh": "自动化 CircleCI：pipelines, workflows, jobs, and project configuration.。",
+              "en": "Automate CircleCI: pipelines, workflows, jobs, and project configuration."
+            },
+            {
+              "name": "Datadog Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/datadog-automation/",
+              "zh": "自动化 Datadog：monitors, dashboards, metrics, incidents, and alerts.。",
+              "en": "Automate Datadog: monitors, dashboards, metrics, incidents, and alerts."
+            },
+            {
+              "name": "GitHub Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/github-automation/",
+              "zh": "自动化 GitHub：issues, PRs, repos, branches, actions, and code search.。",
+              "en": "Automate GitHub: issues, PRs, repos, branches, actions, and code search."
+            },
+            {
+              "name": "GitLab Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/gitlab-automation/",
+              "zh": "自动化 GitLab：issues, MRs, projects, pipelines, and branches.。",
+              "en": "Automate GitLab: issues, MRs, projects, pipelines, and branches."
+            },
+            {
+              "name": "PagerDuty Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/pagerduty-automation/",
+              "zh": "自动化 PagerDuty：incidents, services, schedules, escalation policies, and on-call.。",
+              "en": "Automate PagerDuty: incidents, services, schedules, escalation policies, and on-call."
+            },
+            {
+              "name": "Render Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/render-automation/",
+              "zh": "自动化 Render：services, deploys, and project management.。",
+              "en": "Automate Render: services, deploys, and project management."
+            },
+            {
+              "name": "Sentry Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/sentry-automation/",
+              "zh": "自动化 Sentry：issues, events, projects, releases, and alerts.。",
+              "en": "Automate Sentry: issues, events, projects, releases, and alerts."
+            },
+            {
+              "name": "Supabase Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/supabase-automation/",
+              "zh": "自动化 Supabase：SQL queries, table schemas, edge functions, and storage.。",
+              "en": "Automate Supabase: SQL queries, table schemas, edge functions, and storage."
+            },
+            {
+              "name": "Vercel Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/vercel-automation/",
+              "zh": "自动化 Vercel：deployments, projects, domains, environment variables, and logs.。",
+              "en": "Automate Vercel: deployments, projects, domains, environment variables, and logs."
+            }
+          ]
+        },
+        {
+          "title": "存储与文件",
+          "titleEn": "Storage & Files",
+          "items": [
+            {
+              "name": "Box Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/box-automation/",
+              "zh": "自动化 Box：files, folders, search, sharing, collaborations, and sign requests.。",
+              "en": "Automate Box: files, folders, search, sharing, collaborations, and sign requests."
+            },
+            {
+              "name": "Dropbox Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/dropbox-automation/",
+              "zh": "自动化 Dropbox：files, folders, search, sharing, and batch operations.。",
+              "en": "Automate Dropbox: files, folders, search, sharing, and batch operations."
+            },
+            {
+              "name": "Google Drive Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/google-drive-automation/",
+              "zh": "自动化 Google Drive：upload, download, search, share, and organize files.。",
+              "en": "Automate Google Drive: upload, download, search, share, and organize files."
+            },
+            {
+              "name": "OneDrive Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/one-drive-automation/",
+              "zh": "自动化 OneDrive：files, folders, search, sharing, permissions, and versioning.。",
+              "en": "Automate OneDrive: files, folders, search, sharing, permissions, and versioning."
+            }
+          ]
+        },
+        {
+          "title": "电子表格与数据库",
+          "titleEn": "Spreadsheets & Databases",
+          "items": [
+            {
+              "name": "Airtable Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/airtable-automation/",
+              "zh": "自动化 Airtable：records, tables, bases, views, and field management.。",
+              "en": "Automate Airtable: records, tables, bases, views, and field management."
+            },
+            {
+              "name": "Coda Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/coda-automation/",
+              "zh": "自动化 Coda：docs, tables, rows, formulas, and automations.。",
+              "en": "Automate Coda: docs, tables, rows, formulas, and automations."
+            },
+            {
+              "name": "Google Sheets Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/googlesheets-automation/",
+              "zh": "自动化 Google Sheets：read/write cells, formatting, formulas, and batch operations.。",
+              "en": "Automate Google Sheets: read/write cells, formatting, formulas, and batch operations."
+            }
+          ]
+        },
+        {
+          "title": "日历与日程",
+          "titleEn": "Calendar & Scheduling",
+          "items": [
+            {
+              "name": "Cal.com Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/cal-com-automation/",
+              "zh": "自动化 Cal.com：event types, bookings, availability, and scheduling.。",
+              "en": "Automate Cal.com: event types, bookings, availability, and scheduling."
+            },
+            {
+              "name": "Calendly Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/calendly-automation/",
+              "zh": "自动化 Calendly：events, invitees, event types, scheduling links, and availability.。",
+              "en": "Automate Calendly: events, invitees, event types, scheduling links, and availability."
+            },
+            {
+              "name": "Google Calendar Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/google-calendar-automation/",
+              "zh": "自动化 Google Calendar：events, attendees, free/busy, and recurring schedules.。",
+              "en": "Automate Google Calendar: events, attendees, free/busy, and recurring schedules."
+            },
+            {
+              "name": "Outlook Calendar Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/outlook-calendar-automation/",
+              "zh": "自动化 Outlook Calendar：events, attendees, reminders, and recurring schedules.。",
+              "en": "Automate Outlook Calendar: events, attendees, reminders, and recurring schedules."
+            }
+          ]
+        },
+        {
+          "title": "社交媒体",
+          "titleEn": "Social Media",
+          "items": [
+            {
+              "name": "Instagram Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/instagram-automation/",
+              "zh": "自动化 Instagram：posts, stories, comments, media, and business insights.。",
+              "en": "Automate Instagram: posts, stories, comments, media, and business insights."
+            },
+            {
+              "name": "LinkedIn Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/linkedin-automation/",
+              "zh": "自动化 LinkedIn：posts, profiles, companies, images, and comments.。",
+              "en": "Automate LinkedIn: posts, profiles, companies, images, and comments."
+            },
+            {
+              "name": "Reddit Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/reddit-automation/",
+              "zh": "自动化 Reddit：posts, comments, subreddits, voting, and moderation.。",
+              "en": "Automate Reddit: posts, comments, subreddits, voting, and moderation."
+            },
+            {
+              "name": "TikTok Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/tiktok-automation/",
+              "zh": "自动化 TikTok：video uploads, queries, and creator management.。",
+              "en": "Automate TikTok: video uploads, queries, and creator management."
+            },
+            {
+              "name": "Twitter Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/twitter-automation/",
+              "zh": "自动化 Twitter：tweets, search, users, lists, and engagement.。",
+              "en": "Automate Twitter/X: tweets, search, users, lists, and engagement."
+            },
+            {
+              "name": "YouTube Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/youtube-automation/",
+              "zh": "自动化 YouTube：videos, channels, playlists, comments, and subscriptions.。",
+              "en": "Automate YouTube: videos, channels, playlists, comments, and subscriptions."
+            }
+          ]
+        },
+        {
+          "title": "营销与邮件营销",
+          "titleEn": "Marketing & Email Marketing",
+          "items": [
+            {
+              "name": "ActiveCampaign Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/activecampaign-automation/",
+              "zh": "自动化 ActiveCampaign：contacts, deals, campaigns, lists, and automations.。",
+              "en": "Automate ActiveCampaign: contacts, deals, campaigns, lists, and automations."
+            },
+            {
+              "name": "Brevo Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/brevo-automation/",
+              "zh": "自动化 Brevo：contacts, email campaigns, transactional emails, and lists.。",
+              "en": "Automate Brevo: contacts, email campaigns, transactional emails, and lists."
+            },
+            {
+              "name": "ConvertKit Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/convertkit-automation/",
+              "zh": "自动化 ConvertKit：subscribers, tags, sequences, broadcasts, and forms.。",
+              "en": "Automate ConvertKit (Kit): subscribers, tags, sequences, broadcasts, and forms."
+            },
+            {
+              "name": "Klaviyo Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/klaviyo-automation/",
+              "zh": "自动化 Klaviyo：profiles, lists, segments, campaigns, and events.。",
+              "en": "Automate Klaviyo: profiles, lists, segments, campaigns, and events."
+            },
+            {
+              "name": "Mailchimp Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/mailchimp-automation/",
+              "zh": "自动化 Mailchimp：audiences, campaigns, templates, segments, and reports.。",
+              "en": "Automate Mailchimp: audiences, campaigns, templates, segments, and reports."
+            }
+          ]
+        },
+        {
+          "title": "支持与客服",
+          "titleEn": "Support & Helpdesk",
+          "items": [
+            {
+              "name": "Freshdesk Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/freshdesk-automation/",
+              "zh": "自动化 Freshdesk：tickets, contacts, agents, groups, and canned responses.。",
+              "en": "Automate Freshdesk: tickets, contacts, agents, groups, and canned responses."
+            },
+            {
+              "name": "Freshservice Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/freshservice-automation/",
+              "zh": "自动化 Freshservice：tickets, assets, changes, problems, and service catalog.。",
+              "en": "Automate Freshservice: tickets, assets, changes, problems, and service catalog."
+            },
+            {
+              "name": "Help Scout Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/helpdesk-automation/",
+              "zh": "自动化 Help Scout：conversations, customers, mailboxes, and tags.。",
+              "en": "Automate Help Scout: conversations, customers, mailboxes, and tags."
+            },
+            {
+              "name": "Zendesk Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/zendesk-automation/",
+              "zh": "自动化 Zendesk：tickets, users, organizations, search, and macros.。",
+              "en": "Automate Zendesk: tickets, users, organizations, search, and macros."
+            }
+          ]
+        },
+        {
+          "title": "电商与支付",
+          "titleEn": "E-commerce & Payments",
+          "items": [
+            {
+              "name": "Shopify Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/shopify-automation/",
+              "zh": "自动化 Shopify：products, orders, customers, inventory, and GraphQL queries.。",
+              "en": "Automate Shopify: products, orders, customers, inventory, and GraphQL queries."
+            },
+            {
+              "name": "Square Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/square-automation/",
+              "zh": "自动化 Square：payments, customers, catalog, orders, and locations.。",
+              "en": "Automate Square: payments, customers, catalog, orders, and locations."
+            },
+            {
+              "name": "Stripe Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/stripe-automation/",
+              "zh": "自动化 Stripe：charges, customers, products, subscriptions, and refunds.。",
+              "en": "Automate Stripe: charges, customers, products, subscriptions, and refunds."
+            }
+          ]
+        },
+        {
+          "title": "设计与协作",
+          "titleEn": "Design & Collaboration",
+          "items": [
+            {
+              "name": "Canva Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/canva-automation/",
+              "zh": "自动化 Canva：designs, templates, assets, folders, and brand kits.。",
+              "en": "Automate Canva: designs, templates, assets, folders, and brand kits."
+            },
+            {
+              "name": "Confluence Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/confluence-automation/",
+              "zh": "自动化 Confluence：pages, spaces, search, CQL, labels, and versions.。",
+              "en": "Automate Confluence: pages, spaces, search, CQL, labels, and versions."
+            },
+            {
+              "name": "DocuSign Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/docusign-automation/",
+              "zh": "自动化 DocuSign：envelopes, templates, signing, and document management.。",
+              "en": "Automate DocuSign: envelopes, templates, signing, and document management."
+            },
+            {
+              "name": "Figma Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/figma-automation/",
+              "zh": "自动化 Figma：files, components, comments, projects, and team management.。",
+              "en": "Automate Figma: files, components, comments, projects, and team management."
+            },
+            {
+              "name": "Miro Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/miro-automation/",
+              "zh": "自动化 Miro：boards, sticky notes, shapes, connectors, and items.。",
+              "en": "Automate Miro: boards, sticky notes, shapes, connectors, and items."
+            },
+            {
+              "name": "Webflow Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/webflow-automation/",
+              "zh": "自动化 Webflow：CMS collections, items, sites, publishing, and assets.。",
+              "en": "Automate Webflow: CMS collections, items, sites, publishing, and assets."
+            }
+          ]
+        },
+        {
+          "title": "分析与数据",
+          "titleEn": "Analytics & Data",
+          "items": [
+            {
+              "name": "Amplitude Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/amplitude-automation/",
+              "zh": "自动化 Amplitude：events, cohorts, user properties, and analytics queries.。",
+              "en": "Automate Amplitude: events, cohorts, user properties, and analytics queries."
+            },
+            {
+              "name": "Google Analytics Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/google-analytics-automation/",
+              "zh": "自动化 Google Analytics：reports, dimensions, metrics, and property management.。",
+              "en": "Automate Google Analytics: reports, dimensions, metrics, and property management."
+            },
+            {
+              "name": "Mixpanel Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/mixpanel-automation/",
+              "zh": "自动化 Mixpanel：events, funnels, cohorts, annotations, and JQL queries.。",
+              "en": "Automate Mixpanel: events, funnels, cohorts, annotations, and JQL queries."
+            },
+            {
+              "name": "PostHog Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/posthog-automation/",
+              "zh": "自动化 PostHog：events, persons, feature flags, insights, and annotations.。",
+              "en": "Automate PostHog: events, persons, feature flags, insights, and annotations."
+            },
+            {
+              "name": "Segment Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/segment-automation/",
+              "zh": "自动化 Segment：sources, destinations, tracking, and warehouse connections.。",
+              "en": "Automate Segment: sources, destinations, tracking, and warehouse connections."
+            }
+          ]
+        },
+        {
+          "title": "人事",
+          "titleEn": "HR & People",
+          "items": [
+            {
+              "name": "BambooHR Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/bamboohr-automation/",
+              "zh": "自动化 BambooHR：employees, time off, reports, and directory management.。",
+              "en": "Automate BambooHR: employees, time off, reports, and directory management."
+            }
+          ]
+        },
+        {
+          "title": "自动化平台",
+          "titleEn": "Automation Platforms",
+          "items": [
+            {
+              "name": "Make Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/make-automation/",
+              "zh": "自动化 Make：scenarios, connections, and execution management.。",
+              "en": "Automate Make (Integromat): scenarios, connections, and execution management."
+            }
+          ]
+        },
+        {
+          "title": "会议",
+          "titleEn": "Zoom & Meetings",
+          "items": [
+            {
+              "name": "Zoom Automation",
+              "url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/zoom-automation/",
+              "zh": "自动化 Zoom：meetings, recordings, participants, webinars, and reports.。",
+              "en": "Automate Zoom: meetings, recordings, participants, webinars, and reports."
+            }
+          ]
+        }
+      ],
+      "introZh": "通过 Rube MCP (Composio) 为 78 个 SaaS 应用预构建的工作流技能。每个技能包含工具序列、参数指导、已知陷阱和快速参考表，全部使用从 Composio API 发现的真实工具 slug。"
+    }
+  ]
+}
