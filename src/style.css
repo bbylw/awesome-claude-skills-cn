@@ -313,7 +313,7 @@ main {
 /* Default link colour. Without this, prose links fall back to the
    browser blue and underlines. Tint them to the gold theme, keep
    visited gold, and use a soft underline that strengthens on hover.
-   Button, nav, card and footer links keep their own styles below. */
+   Button, nav and card links keep their own styles below. */
 a {
   color: var(--accent);
 }
@@ -402,6 +402,19 @@ mark {
     box-shadow 0.25s ease;
 }
 
+.search-row input::-webkit-search-cancel-button,
+.search-row input::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
+.search-row input::-ms-clear {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
 .search-row input::placeholder {
   color: var(--text-muted);
 }
@@ -451,11 +464,16 @@ mark {
 }
 
 .filter-row select {
-  padding: 9px 12px;
+  padding: 9px 38px 9px 12px;
   min-height: 44px;
   border-radius: var(--radius-s);
   border: 1px solid var(--border-light);
-  background: var(--bg-input);
+  appearance: none;
+  -webkit-appearance: none;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23c9a962' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 9 7 7 7-7'/%3E%3C/svg%3E")
+      right 14px center / 12px 12px no-repeat,
+    var(--bg-input);
   color: var(--text-primary);
   font-size: 0.95rem;
   font-family: inherit;
@@ -539,6 +557,10 @@ mark {
   font-size: 0.94rem;
   line-height: 1.7;
   margin-bottom: 14px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .card-meta {
@@ -669,6 +691,13 @@ mark {
   background: rgba(255, 255, 255, 0.03);
 }
 
+/* The open category bar is sticky over scrolling cards. Its hover tint
+   must stay near-opaque, or the cards show through the transparent
+   hover layer above. */
+.cat-details .cat-summary:hover {
+  background: rgba(34, 34, 34, 0.98);
+}
+
 .cat-summary::-webkit-details-marker {
   display: none;
 }
@@ -678,6 +707,9 @@ mark {
   color: var(--text-primary) !important;
   font-size: 1.28rem !important;
   font-weight: 700;
+  /* TOC anchors target this heading (the id lives here, not on the
+     summary), so the landing offset must be on the heading itself. */
+  scroll-margin-top: calc(var(--toolbar-top) + var(--toolbar-h) + 14px);
 }
 
 .cat-count {
@@ -815,10 +847,10 @@ code {
 
 pre {
   background: #101010;
-  padding: 20px 22px;
+  padding: 18px 20px;
   border-radius: var(--radius-m);
   overflow-x: auto;
-  margin: 16px 0 20px;
+  margin: 12px 0 16px;
   border: 1px solid var(--border);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
 }
@@ -844,13 +876,18 @@ ul.body-list li {
   padding-left: 4px;
 }
 
+ol li pre,
+ul.body-list li pre {
+  margin: 8px 0 10px;
+}
+
 ol li::marker,
 ul.body-list li::marker {
   color: var(--accent);
   font-weight: 600;
 }
 
-/* ---------- Buttons / footer ---------- */
+/* ---------- Buttons ---------- */
 
 .cta-buttons {
   display: flex;
@@ -908,31 +945,6 @@ ul.body-list li::marker {
   transform: translateY(-2px);
 }
 
-footer {
-  background: var(--bg-secondary);
-  border-top: 1px solid var(--border);
-  padding: 44px 0 40px;
-  text-align: center;
-  margin-top: 36px;
-}
-
-footer a {
-  color: var(--accent);
-  text-decoration: none;
-}
-
-footer a:hover {
-  color: var(--accent-hover);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-footer p {
-  color: var(--text-secondary);
-  margin-bottom: 8px;
-  font-size: 0.93rem;
-}
-
 /* ---------- Scrollbar ---------- */
 
 ::-webkit-scrollbar {
@@ -952,6 +964,46 @@ footer p {
 
 ::-webkit-scrollbar-track {
   background: transparent;
+}
+
+/* ---------- Touch devices ---------- */
+/* Tap can leave :hover stuck on touch screens. Cancel the lift, fill
+   and slide effects there; colours on plain links stay harmless. */
+@media (hover: none), (pointer: coarse) {
+  .skill-card:hover {
+    transform: none;
+    border-color: var(--border);
+    box-shadow: var(--shadow-card);
+  }
+
+  .skill-card:hover::before {
+    transform: scaleX(0);
+  }
+
+  .card-link:hover {
+    background: var(--accent-soft);
+    border-color: rgba(201, 169, 98, 0.45);
+    color: var(--accent-hover);
+  }
+
+  .card-link:hover .card-arrow {
+    transform: none;
+  }
+
+  .toc a:hover,
+  .btn-primary:hover,
+  .btn-secondary:hover {
+    transform: none;
+  }
+
+  .btn-primary:hover {
+    box-shadow: 0 4px 18px var(--accent-glow);
+  }
+
+  nav a:hover {
+    background: transparent;
+    color: var(--text-secondary);
+  }
 }
 
 /* ---------- Motion ---------- */
@@ -1012,7 +1064,8 @@ footer p {
     scroll-margin-top: calc(var(--nav-h) + 20px);
   }
 
-  .cat-summary {
+  .cat-summary,
+  .cat-title {
     scroll-margin-top: calc(var(--toolbar-top) + var(--toolbar-h) + 12px);
   }
 
@@ -1076,7 +1129,135 @@ footer p {
     padding: 5px 12px;
   }
 
+  .toc {
+    padding: 18px;
+  }
+
+  .toc ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .toc a {
+    padding: 9px 10px;
+    font-size: 0.85rem;
+    min-width: 0;
+  }
+
   pre {
     padding: 16px;
+  }
+}
+
+/* ---------- Print ---------- */
+
+@media print {
+  :root {
+    --toolbar-top: 0px;
+  }
+
+  body {
+    background: #fff;
+    color: #111;
+    font-size: 12pt;
+  }
+
+  header,
+  .section,
+  .skill-card,
+  .toc,
+  pre {
+    background: #fff !important;
+    box-shadow: none !important;
+    border-color: #ccc !important;
+    color: #111;
+  }
+
+  header {
+    padding: 12px 0 16px;
+  }
+
+  header::after,
+  .skill-card::before {
+    display: none;
+  }
+
+  header h1 {
+    background: none;
+    -webkit-text-fill-color: #111;
+    color: #111;
+  }
+
+  header p,
+  .section p.lead,
+  .section h2,
+  .section h3,
+  .subcat,
+  .cat-title,
+  .skill-card h4,
+  .skill-card p,
+  ol li,
+  ul.body-list li,
+  .toc h3,
+  .toc a,
+  footer p {
+    color: #222 !important;
+  }
+
+  .section a,
+  .cat-intro a,
+  .author a {
+    color: #6b5313 !important;
+    text-decoration-color: #bbb !important;
+  }
+
+  .tag {
+    border-color: #ccc;
+    background: #f4f4f4;
+    color: #333;
+  }
+
+  .tag-site {
+    background: #f7f0da;
+    color: #6b5313;
+  }
+
+  code {
+    background: #f4f4f4;
+    border-color: #ddd;
+    color: #333;
+  }
+
+  pre code {
+    color: #222;
+  }
+
+  nav,
+  .toolbar,
+  .cta-buttons,
+  .skip-link,
+  .cat-toggle,
+  .card-link {
+    display: none !important;
+  }
+
+  .cat-details .cat-summary {
+    position: static;
+    background: #fff !important;
+    box-shadow: none;
+  }
+
+  /* Print every category, even the ones collapsed on screen. */
+  .cat-details:not([open]) > :not(summary) {
+    display: block !important;
+  }
+
+  .section {
+    break-inside: avoid-page;
+    margin-bottom: 16px;
+  }
+
+  .skill-card {
+    break-inside: avoid;
   }
 }
