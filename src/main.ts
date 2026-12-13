@@ -14,6 +14,22 @@ const noResult = document.getElementById("no-result")!;
 const clearBtn = document.getElementById("search-clear") as HTMLButtonElement;
 const expandBtn = document.getElementById("expand-all") as HTMLButtonElement;
 
+// Keep the sticky category bar aligned below the sticky toolbar.
+// The toolbar height changes with layout, so measure it and set
+// --cat-bar-top / --toolbar-h. This only syncs sticky offsets.
+const toolbar = document.getElementById("toolbar");
+const syncStickyOffsets = () => {
+  if (!toolbar) return;
+  const root = document.documentElement;
+  const h = Math.ceil(toolbar.getBoundingClientRect().height);
+  root.style.setProperty("--toolbar-h", `${h}px`);
+  const navH = document.querySelector("nav")?.getBoundingClientRect().height ?? 65;
+  root.style.setProperty("--cat-bar-top", `${Math.ceil(navH) + 10 + h + 8}px`);
+};
+syncStickyOffsets();
+window.addEventListener("resize", syncStickyOffsets);
+new ResizeObserver(syncStickyOffsets).observe(toolbar!);
+
 const debounced = <A extends unknown[]>(fn: (...a: A) => void, ms: number) => {
   let t: ReturnType<typeof setTimeout> | undefined;
   return (...a: A) => {

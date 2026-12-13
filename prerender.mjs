@@ -23,7 +23,7 @@ const card = (s, cat) => `
       <li><span class="tag">${esc(cat.titleZh)}</span></li>
       <li><span class="tag tag-site">${isGithubUrl(s.url) ? "GitHub" : "外部网站"}</span></li>
     </ul>
-    <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">查看详情 →</a>
+    <a class="card-link" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">查看详情 <span class="card-arrow" aria-hidden="true">→</span></a>
     ${s.author ? `<div class="author">作者: <a href="${esc(s.authorUrl ?? s.url)}" target="_blank" rel="noopener noreferrer">@${esc(s.author)}</a></div>` : ""}
   </article>`;
 
@@ -33,7 +33,11 @@ const renderPage = () => `
     <div class="container">
       <h1>🤖 Claude Skills 精选资源</h1>
       <p>精选的实用 Claude Skills 清单，涵盖文档处理、开发工具、数据分析、商业营销等多个领域，帮助您在 Claude.ai、Claude Code 和 Claude API 中提升生产力。</p>
-      <div class="stats">共收录 <b>${total}</b> 个技能 · <b>${data.categories.length}</b> 个分类 · 跟随上游 <a href="${UPSTREAM}" target="_blank" rel="noopener noreferrer">ComposioHQ/awesome-claude-skills</a> 更新</div>
+      <div class="stats">
+        <span class="stat-chip">共收录 <b>${total}</b> 个技能</span>
+        <span class="stat-chip"><b>${data.categories.length}</b> 个分类</span>
+        <span class="stat-chip">跟随上游 <a href="${UPSTREAM}" target="_blank" rel="noopener noreferrer">ComposioHQ/awesome-claude-skills</a> 更新</span>
+      </div>
       <div class="cta-buttons">
         <a href="#skills" class="btn btn-primary">浏览技能</a>
         <a href="#getting-started" class="btn btn-secondary">开始使用</a>
