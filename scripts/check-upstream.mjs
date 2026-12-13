@@ -17,11 +17,13 @@ const normUrl = (u) =>
       "https://github.com/obra/superpowers/tree/skills/root-cause-tracing",
     );
 
-// Upstream README uses relative links (./stripe-automation/) for the 78
-// Composio app-automation skills. Those directories were at the repo root
-// until commit 2790447 reorganized them, so they no longer exist on master.
-// The local copies therefore point at the last commit that still had them
-// at the root (99e2a29). normUrl above strips the ref, so this stays in sync.
+// Policy: follow the latest upstream. Items upstream has discarded are
+// discarded here too. The 78 "App Automation via Composio" skills are still
+// listed in the upstream README as relative links (./stripe-automation/),
+// but their directories no longer exist on upstream master (they were
+// removed in the 2790447 reorganization and are absent from
+// composio-skills/). They are intentionally excluded from both sides.
+const DROPPED_HEADING = "App Automation via Composio";
 const resolveUrl = (u) =>
   u.startsWith("./")
     ? "https://github.com/ComposioHQ/awesome-claude-skills/tree/master/" + u.slice(2)
@@ -74,7 +76,8 @@ if (!res.ok) {
   console.error(`check-upstream: failed to fetch upstream README (${res.status})`);
   process.exit(1);
 }
-const upstream = parseUpstream(await res.text());
+const upstreamAll = parseUpstream(await res.text());
+const upstream = upstreamAll.filter((i) => i.heading !== DROPPED_HEADING);
 
 const byUrl = (list) => new Map(list.map((i) => [normUrl(i.url), i]));
 const upMap = byUrl(upstream);
@@ -87,7 +90,8 @@ const renamed = upstream.filter((i) => {
   return l && l.name !== i.name;
 });
 
-console.log(`Upstream skills: ${upstream.length}`);
+console.log(`Upstream skills (kept): ${upstream.length}`);
+console.log(`Upstream skills (dropped, absent upstream): ${upstreamAll.length - upstream.length}`);
 console.log(`Local skills:    ${localItems.length}`);
 console.log(`Added upstream:  ${added.length}`);
 for (const i of added) console.log(`  + [${i.heading ?? "?"}] ${i.name} — ${i.url}`);
