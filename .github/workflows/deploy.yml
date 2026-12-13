@@ -1,0 +1,70 @@
+# GitHub official pattern for custom workflows with GitHub Pages:
+# a build job uploads the artifact, a separate deploy job publishes it.
+# Docs: https://docs.github.com/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Least privilege by default. Only the deploy job gets Pages permissions.
+permissions:
+  contents: read
+
+# Allow only one concurrent deployment, skipping runs queued between the
+# run in-progress and latest queued. Do NOT cancel in-progress runs.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  # Build job
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      # pnpm before setup-node (see ci.yml). Version from packageManager.
+      - name: Install pnpm
+        uses: pnpm/action-setup@v6.1.1
+
+      - name: Install Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build
+        run: pnpm build
+
+      # The site uses a custom domain (CNAME at repo root). dist/ does not
+      # contain it, so copy it in or the domain would be lost on deploy.
+      - name: Include custom domain
+        run: cp CNAME dist/CNAME
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: ./dist
+
+  # Deployment job
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1
