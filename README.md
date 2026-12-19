@@ -138,6 +138,7 @@ Claude Skills 是可复用的指令包，教 AI 智能体如何处理一类特�
 
 ### 创意与媒体
 
+- [60db Skills](https://github.com/60db-ai/60db.ai-skills) - 调用 60db 语音 AI：30 种语言的语音合成、40 多种语言的语音识别、声音克隆与语音库管理，全部通过一个零依赖的 Python CLI 调用。 _作者：[@60db-ai](https://github.com/60db-ai)_
 - [anydesign](https://github.com/uxKero/anydesign) - 分析任意图片、URL 或 Figma 文件，生成结构化 design.md（含设计系统、组件清单与重建说明），可移植到 v0、Lovable、Cursor 等 AI 建站工具。 _作者：[@uxKero](https://github.com/uxKero)_
 - [Canvas Design](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/canvas-design/) - 使用设计哲学在 PNG 和 PDF 文档中创作精美的视觉艺术中心、海报。
 - [imagen](https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen) - 使用 Google Gemini 的图像生成 API 产生图标、插画与视觉资产。 _作者：[@sanjay3290](https://github.com/sanjay3290)_
