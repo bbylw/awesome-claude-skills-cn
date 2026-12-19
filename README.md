@@ -123,6 +123,7 @@ Claude Skills 是可复用的指令包，教 AI 智能体如何处理一类特�
 - [Brand Guidelines](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/brand-guidelines/) - 将 Anthropic 官方品牌色彩和排版应用到 artifacts 中，确保统一的视觉形象。
 - [Competitive Ads Extractor](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/competitive-ads-extractor/) - 从广告库中提取并分析竞品广告，了解产生共鸣的营销策略。
 - [Domain Name Brainstormer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/domain-name-brainstormer/) - 产生创意域名并检查 .com, .io, .dev, .ai 等后缀的可用性。
+- [FirstSales Skills](https://github.com/firstsalesio/firstsales-skills) - 通过 FirstSales CLI 和只读 MCP 服务器运行 B2B 冷邮件外联：查找并验证潜在客户、起草个性化邮件供审核、管理发件邮箱与跟进。 _作者：[@firstsalesio](https://github.com/firstsalesio)_
 - [Internal Comms](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/internal-comms/) - 帮助编写内部通知、简报、FAQs 和项目状态报告。
 - [Lead Research Assistant](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant/) - 通过分析产品与搜索目标公司，识别并评估高质量的潜在客户。
 
