@@ -125,6 +125,7 @@ Claude Skills 是可复用的指令包，教 AI 智能体如何处理一类特�
 - [Domain Name Brainstormer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/domain-name-brainstormer/) - 产生创意域名并检查 .com, .io, .dev, .ai 等后缀的可用性。
 - [Internal Comms](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/internal-comms/) - 帮助编写内部通知、简报、FAQs 和项目状态报告。
 - [Lead Research Assistant](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/lead-research-assistant/) - 通过分析产品与搜索目标公司，识别并评估高质量的潜在客户。
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) - GTM skills for Claude, ChatGPT and Cursor: build B2B prospect lists, enrich and verify contacts, research accounts and keep CRM records clean.
 
 ### 沟通与写作
 
