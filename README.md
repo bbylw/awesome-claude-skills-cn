@@ -108,6 +108,7 @@ Claude Skills 是可复用的指令包，教 AI 智能体如何处理一类特�
 - [test-driven-development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) - 在编写实现代码前，先用于实现功能或修复 Bug 的技能。
 - [using-git-worktrees](https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/) - 创建孤立的 Git worktrees，带有智能目录选择与安全验证。
 - [Webapp Testing](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/webapp-testing/) - 使用 Playwright 测试本地 Web 应用，验证前端功能并捕捉截图。
+- [Plex AI](https://github.com/pnetcloud/plex-ai/tree/portable/skills/plex) - 为 Claude Code 专业代理配置各角色的模型档位，并校验任务交接。安装前请查看项目的客户端配置说明。
 
 ### 数据与分析
 
